@@ -1,7 +1,207 @@
 {
-  "generated_at": "2026-11-30T03:04:53.007951+00:00",
-  "total": 1152,
+  "generated_at": "2026-12-01T10:21:32.862333+00:00",
+  "total": 1172,
   "items": [
+    {
+      "key": "0776cffe24b03e8f9217f9c73aebb3b4546f71ae",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "大場陽子:「ジングル・ベル」~両手のための~ ミニピアノでクリスマス",
+      "url": "https://www.editionkawai.jp/item/detail/90280/",
+      "published_at": "",
+      "first_seen": "2026-12-01T10:20:53.328859+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "c90f6129b65186565859a156a49cbc7403b684ae",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "大政直人:「バナナ・シェイク・ラグ」発表会ピアノ曲集",
+      "url": "https://www.editionkawai.jp/item/detail/93704/",
+      "published_at": "",
+      "first_seen": "2026-12-01T10:20:53.328859+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "0b0ff21a206ce390da01f789453421dd4ff0d127",
+      "publisher": "ゼーレ弦楽器工房",
+      "publisher_id": "seele",
+      "title": "Oriente オリエンテ",
+      "url": "https://seele.ocnk.net/product/2724",
+      "published_at": "2026-11-30T15:54:14+09:00",
+      "first_seen": "2026-12-01T10:20:32.924591+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "bf32c88c37d3e7919df44cd2ae0137e7dc0b583a",
+      "publisher": "ゼーレ弦楽器工房",
+      "publisher_id": "seele",
+      "title": "Bass Bass Bass ざ・低音一家",
+      "url": "https://seele.ocnk.net/product/996",
+      "published_at": "2026-12-01T18:35:25+09:00",
+      "first_seen": "2026-12-01T10:20:32.924591+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "c84a274c5ac06e691dded2252302f0fd586a4de8",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ピアノ協奏曲第2番 / 作曲:ラフマニノフ 編曲:ヤンセン (ピアノ&吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=194974953",
+      "published_at": "2026-12-01T15:08:51+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "a4e0c9977d5acd79c75789d4fdb9753310e0eb2c",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) パガニーニの主題による狂詩曲 / ラフマニノフ 編曲:ヤンセン (ピアノ&吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974954",
+      "published_at": "2026-12-01T15:08:51+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "a57b5057ef44f610e8df471ada7432fb7ee5bd4f",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) パガニーニの主題による狂詩曲 / ラフマニノフ 編曲:ヤンセン (ピアノ&吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=194974955",
+      "published_at": "2026-12-01T15:08:52+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "fed2f7696e270376720b224425ed7c40b415a055",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) センセマヤ / 作曲:レブエルタス 編曲:ヤンセン (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974957",
+      "published_at": "2026-12-01T15:08:52+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f882c420511d4a1cdd0d62871afe6aa829d79370",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) センセマヤ / 作曲:レブエルタス 編曲:ヤンセン (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=194974958",
+      "published_at": "2026-12-01T15:08:52+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "8529f2defab1957b653a0418ed54225a8a374e7a",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) バレエ組曲第1番 / 作曲:ショスタコーヴィチ 編曲:ヤンセン (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974959",
+      "published_at": "2026-12-01T15:08:53+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f65ca51638011083897baa553ac351edc9bed3f0",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) バレエ組曲第1番 / 作曲:ショスタコーヴィチ 編曲:ヤンセン (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=194974960",
+      "published_at": "2026-12-01T15:08:53+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "8124bee407a65ed093253fa8f9d1511b4f5c6340",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 神々の黄昏 交響組曲 / 作曲:ワーグナー 編曲:ヤンセン (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974961",
+      "published_at": "2026-12-01T15:08:54+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "657d53f1349efd6884a56cf23f9d761146636825",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 神々の黄昏 交響組曲 / 作曲:ワーグナー 編曲:ヤンセン (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=194974962",
+      "published_at": "2026-12-01T15:08:54+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "38243ded9450ba6654b4eada2cc790a9fd8b94e2",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) スカラムーシュ / 作曲:ミヨー (アルト・サクソフォーン&吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974963",
+      "published_at": "2026-12-01T15:08:54+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4e26433be702f8882d14e3f2e58af018faaa172a",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) スカラムーシュ / 作曲:ミヨー (アルト・サクソフォーン&吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=194974964",
+      "published_at": "2026-12-01T15:08:55+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "eaa6781928aa665f66a0e3e500242ba40b8b929f",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 「すずめばち」序曲 / ヴォーン=ウィリアムス 編曲:ファンレーウェン (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974965",
+      "published_at": "2026-12-01T15:08:55+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "11609413bf0825d04c49ffa4aae22444fa174815",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 「すずめばち」序曲 / ヴォーン=ウィリアムス 編曲:ファンレーウェン (吹奏楽)(スコア+パート)",
+      "url": "https://goldenheartspublications.com/?pid=194974966",
+      "published_at": "2026-12-01T15:08:55+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "078a55596e112267e2f378155b4c0f791376edee",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) サクソフォーン協奏曲 / 作曲:グラズノフ (アルト・サクソフォーン&吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=194974967",
+      "published_at": "2026-12-01T15:08:56+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "a748a264bd33f9b8b8d556a88c24591ac7495aff",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) サクソフォーン協奏曲 / 作曲:グラズノフ (アルト・サクソフォーン&吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=194974968",
+      "published_at": "2026-12-01T15:08:56+09:00",
+      "first_seen": "2026-12-01T10:20:28.335491+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "2c5778512606eba873828851e4158df47c0ef3f1",
+      "publisher": "CAFUA RECORDS",
+      "publisher_id": "cafua",
+      "title": "【何が入っているかはお楽しみ!】CAFUAの福袋2027",
+      "url": "https://cafua.shop/?pid=194963512",
+      "published_at": "2026-11-30T18:24:14+09:00",
+      "first_seen": "2026-12-01T10:20:27.382302+00:00",
+      "method": "feed"
+    },
     {
       "key": "f1e24afa3a6fe007d3d3e98feb843b01b98cbb45",
       "publisher": "Golden Hearts Publications",
@@ -9801,206 +10001,6 @@
       "published_at": "2026-09-14T15:09:43+09:00",
       "first_seen": "2026-10-06T16:20:28.995386+00:00",
       "method": "feed"
-    },
-    {
-      "key": "8ee04b902d3df60659900cf14354b2c9a287b2fe",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "【旧価格】Björn Stoll ビョルン・ストール",
-      "url": "https://seele.ocnk.net/product/2356",
-      "published_at": "2026-09-14T15:10:21+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "5472a8f63423127c0e6e0c386d804b3077844242",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2624",
-      "published_at": "2026-09-14T15:10:56+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "64c08693ae1ec4ca2bbc2b61bf5885d2bfafe31c",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Grazioso グラッツィオーゾ",
-      "url": "https://seele.ocnk.net/product/2617",
-      "published_at": "2026-09-14T15:11:34+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "6864942fbd719d4ecbbc92776ecc03434e00d867",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2660",
-      "published_at": "2026-09-14T15:11:59+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "a06961e2239117a8f8646953e9600a524c5a750a",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Jay Haide ジェイ・ハイダ",
-      "url": "https://seele.ocnk.net/product/2579",
-      "published_at": "2026-09-14T15:12:31+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "ec407cab12d991d237ce394f6e98dadabc240202",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Grazioso グラッツィオーゾ",
-      "url": "https://seele.ocnk.net/product/2618",
-      "published_at": "2026-09-14T15:12:59+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "7f7ea07b3093e87fab79f80e388146ceaac704e7",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2630",
-      "published_at": "2026-09-14T15:13:31+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "5cd519d4ac8ee0cff81510c1a66b474d2dfe57e6",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "E.M.Pöllmann ペルマン",
-      "url": "https://seele.ocnk.net/product/2234",
-      "published_at": "2026-09-14T15:14:07+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "01056026d25934cef763fa3626aa394c97db7cfc",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2616",
-      "published_at": "2026-09-14T15:14:36+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "66e2cffbd7751d4cf9c6304b00cffc10eec80eb7",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2705",
-      "published_at": "2026-09-14T15:16:21+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "2b27cda12db8251e9d07c9a0a623cff17bf34e53",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "【旧価格】Björn Stoll ビョルン・ストール",
-      "url": "https://seele.ocnk.net/product/2584",
-      "published_at": "2026-09-14T15:17:00+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "154cf3f7a9ab194053fe9676ea08d946da641f53",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Björn Stoll ビョルン・ストール",
-      "url": "https://seele.ocnk.net/product/2694",
-      "published_at": "2026-09-14T15:17:35+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "c019c58847402d93be877e139c17e6e88d8a4c53",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "E.M.Pöllmann ペルマン",
-      "url": "https://seele.ocnk.net/product/1684",
-      "published_at": "2026-09-14T15:18:15+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "338b4f253728b25c7cb97fb29d0bc720bca50051",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "E.M.Pöllmann ペルマン",
-      "url": "https://seele.ocnk.net/product/2288",
-      "published_at": "2026-09-14T15:36:11+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "2d92df55bc791f5cf9d9772eebe192ab32ca6b5b",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2702",
-      "published_at": "2026-09-14T15:36:50+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "eb7a48db749f4596768e06142c5dbf22c9870226",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2674",
-      "published_at": "2026-09-14T15:37:27+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "982e7099b27de4eec4e193df1cf663556a52907f",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Andreas Eastman アンドレア・イーストマン",
-      "url": "https://seele.ocnk.net/product/2683",
-      "published_at": "2026-09-14T15:38:08+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "90fa8051c7d7180c7b355bb6a01616300b007450",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Andreas Eastman アンドレア・イーストマン",
-      "url": "https://seele.ocnk.net/product/2568",
-      "published_at": "2026-09-14T15:38:41+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "9d056b039e80ac1374e86004dde802f7cf205ba4",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "E.M.Pöllmann ペルマン",
-      "url": "https://seele.ocnk.net/product/1762",
-      "published_at": "2026-09-14T15:39:13+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "7c3dfb7c35468908815e773630a2646494b130e5",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Karl Höfner カールヘフナー",
-      "url": "https://seele.ocnk.net/product/2662",
-      "published_at": "2026-09-14T15:39:43+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-11-30T03:04:33.452693+00:00",
+      "last_ok": "2026-12-01T10:21:00.425476+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-11-30T03:04:25.278740+00:00",
+      "last_ok": "2026-12-01T10:20:48.245041+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:07.127604+00:00",
+      "last_ok": "2026-12-01T10:20:27.384137+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:07.749411+00:00",
+      "last_ok": "2026-12-01T10:20:28.337837+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 23,
+      "consecutive_empty": 24,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:50.465129+00:00",
+      "last_ok": "2026-12-01T10:21:30.266380+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-11-30T03:04:05.549176+00:00",
+      "last_ok": "2026-12-01T10:20:25.444803+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-11-30T03:04:18.684767+00:00",
+      "last_ok": "2026-12-01T10:20:41.938157+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:10.834178+00:00",
+      "last_ok": "2026-12-01T10:20:31.878692+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-11-30T03:04:04.844234+00:00",
+      "last_ok": "2026-12-01T10:20:24.238728+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-11-30T03:04:21.216444+00:00",
+      "last_ok": "2026-12-01T10:20:44.402132+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 22,
-      "last_ok": "2026-11-30T03:04:27.079249+00:00",
+      "last_ok": "2026-12-01T10:20:50.650473+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-11-30T03:04:24.107094+00:00",
+      "last_ok": "2026-12-01T10:20:46.967535+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 56,
+      "consecutive_empty": 57,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:52.996188+00:00",
+      "last_ok": "2026-12-01T10:21:32.828044+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 45,
-      "last_ok": "2026-11-30T03:04:34.344443+00:00",
+      "last_ok": "2026-12-01T10:21:01.555993+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-11-30T03:04:29.174218+00:00",
+      "last_ok": "2026-12-01T10:20:53.331436+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-11-30T03:04:45.389243+00:00",
+      "last_ok": "2026-12-01T10:21:24.496849+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-11-30T03:04:11.752741+00:00",
+      "last_ok": "2026-12-01T10:20:32.926936+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 57,
+      "consecutive_empty": 58,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:45.098520+00:00",
+      "last_ok": "2026-12-01T10:21:24.050970+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 56,
+      "consecutive_empty": 57,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:15.592186+00:00",
+      "last_ok": "2026-12-01T10:20:36.196802+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-11-30T03:04:49.753832+00:00",
+      "last_ok": "2026-12-01T10:21:29.539997+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 57,
+      "consecutive_empty": 58,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:48.099185+00:00",
+      "last_ok": "2026-12-01T10:21:27.321334+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-11-30T03:04:44.299668+00:00",
+      "last_ok": "2026-12-01T10:21:22.959968+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 48,
-      "last_ok": "2026-11-30T03:04:43.189130+00:00",
+      "last_ok": "2026-12-01T10:21:21.977454+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:08.490950+00:00",
+      "last_ok": "2026-12-01T10:20:29.276498+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:09.213705+00:00",
+      "last_ok": "2026-12-01T10:20:30.279759+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-11-30T03:04:06.405007+00:00",
+      "last_ok": "2026-12-01T10:20:26.407795+00:00",
       "note": ""
     },
     {
@@ -10270,17 +10270,17 @@
       "publisher": "全音楽譜出版社",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 29,
-      "last_ok": "2026-11-30T03:04:30.622417+00:00",
+      "last_item_count": 13,
+      "last_ok": "2026-12-01T10:20:55.001249+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 57,
+      "consecutive_empty": 58,
       "last_item_count": 0,
-      "last_ok": "2026-11-30T03:04:32.381792+00:00",
+      "last_ok": "2026-12-01T10:20:59.396497+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-11-30T03:04:16.776968+00:00",
+      "last_ok": "2026-12-01T10:20:38.828433+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-11-30T03:04:27.929636+00:00",
+      "last_ok": "2026-12-01T10:20:51.707006+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-11-30T03:04:53.003637+00:00",
+    "finished_at": "2026-12-01T10:21:32.829168+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 15
+    "new_count": 20
   }
 }
