@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-01T10:21:32.862333+00:00",
-  "total": 1172,
+  "generated_at": "2026-12-02T17:13:38.648306+00:00",
+  "total": 1173,
   "items": [
+    {
+      "key": "fc4b3e211cf7a7c2b88a3f58e55a524d6176d9f7",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ホルン協奏曲(グレグソン)(Horn) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/us119",
+      "published_at": "2026-12-02T11:41:26+09:00",
+      "first_seen": "2026-12-02T17:11:49.071455+00:00",
+      "method": "feed"
+    },
     {
       "key": "0776cffe24b03e8f9217f9c73aebb3b4546f71ae",
       "publisher": "カワイ出版",
@@ -9991,25 +10001,15 @@
       "published_at": "2026-09-14T15:09:14+09:00",
       "first_seen": "2026-10-06T16:20:28.995386+00:00",
       "method": "feed"
-    },
-    {
-      "key": "1b3e3accd360ed01a581dec389001f26aa5c0e35",
-      "publisher": "ゼーレ弦楽器工房",
-      "publisher_id": "seele",
-      "title": "Claudio Bacci クラウディオ・バッチ",
-      "url": "https://seele.ocnk.net/product/2599",
-      "published_at": "2026-09-14T15:09:43+09:00",
-      "first_seen": "2026-10-06T16:20:28.995386+00:00",
-      "method": "feed"
     }
   ],
   "health": [
     {
       "publisher_id": "asks-winds",
       "publisher": "ASKS Winds",
-      "last_error": null,
+      "last_error": "HTTP 503",
       "consecutive_empty": 0,
-      "last_item_count": 43,
+      "last_item_count": 0,
       "last_ok": "2026-12-01T10:21:00.425476+00:00",
       "note": ""
     },
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-01T10:20:48.245041+00:00",
+      "last_ok": "2026-12-02T17:12:08.238875+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:27.384137+00:00",
+      "last_ok": "2026-12-02T17:11:51.128720+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:28.337837+00:00",
+      "last_ok": "2026-12-02T17:11:52.134052+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 24,
+      "consecutive_empty": 25,
       "last_item_count": 0,
-      "last_ok": "2026-12-01T10:21:30.266380+00:00",
+      "last_ok": "2026-12-02T17:13:36.503811+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-01T10:20:25.444803+00:00",
+      "last_ok": "2026-12-02T17:11:49.230462+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-01T10:20:41.938157+00:00",
+      "last_ok": "2026-12-02T17:12:03.462545+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:31.878692+00:00",
+      "last_ok": "2026-12-02T17:11:55.161177+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-01T10:20:24.238728+00:00",
+      "last_ok": "2026-12-02T17:11:48.396014+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-01T10:20:44.402132+00:00",
+      "last_ok": "2026-12-02T17:12:05.195794+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 22,
-      "last_ok": "2026-12-01T10:20:50.650473+00:00",
+      "last_ok": "2026-12-02T17:12:10.166115+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-01T10:20:46.967535+00:00",
+      "last_ok": "2026-12-02T17:12:06.960943+00:00",
       "note": ""
     },
     {
@@ -10134,17 +10134,17 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 57,
+      "consecutive_empty": 58,
       "last_item_count": 0,
-      "last_ok": "2026-12-01T10:21:32.828044+00:00",
+      "last_ok": "2026-12-02T17:13:38.363122+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "octavia",
       "publisher": "オクタヴィア・レコード",
-      "last_error": null,
+      "last_error": "HTTP 503",
       "consecutive_empty": 0,
-      "last_item_count": 45,
+      "last_item_count": 0,
       "last_ok": "2026-12-01T10:21:01.555993+00:00",
       "note": ""
     },
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-01T10:20:53.331436+00:00",
+      "last_ok": "2026-12-02T17:12:12.517533+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-01T10:21:24.496849+00:00",
+      "last_ok": "2026-12-02T17:13:31.538152+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-01T10:20:32.926936+00:00",
+      "last_ok": "2026-12-02T17:11:56.035220+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 58,
+      "consecutive_empty": 59,
       "last_item_count": 0,
-      "last_ok": "2026-12-01T10:21:24.050970+00:00",
+      "last_ok": "2026-12-02T17:13:31.208962+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 57,
+      "consecutive_empty": 58,
       "last_item_count": 0,
-      "last_ok": "2026-12-01T10:20:36.196802+00:00",
+      "last_ok": "2026-12-02T17:11:58.955339+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-01T10:21:29.539997+00:00",
+      "last_ok": "2026-12-02T17:13:35.892911+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 58,
+      "consecutive_empty": 59,
       "last_item_count": 0,
-      "last_ok": "2026-12-01T10:21:27.321334+00:00",
+      "last_ok": "2026-12-02T17:13:34.241195+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-01T10:21:22.959968+00:00",
+      "last_ok": "2026-12-02T17:13:30.333032+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 48,
-      "last_ok": "2026-12-01T10:21:21.977454+00:00",
+      "last_ok": "2026-12-02T17:13:29.267920+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:29.276498+00:00",
+      "last_ok": "2026-12-02T17:11:53.326269+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:30.279759+00:00",
+      "last_ok": "2026-12-02T17:11:54.115857+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-01T10:20:26.407795+00:00",
+      "last_ok": "2026-12-02T17:11:50.118949+00:00",
       "note": ""
     },
     {
@@ -10271,17 +10271,17 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 13,
-      "last_ok": "2026-12-01T10:20:55.001249+00:00",
+      "last_ok": "2026-12-02T17:12:14.224597+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
-      "last_error": null,
+      "last_error": "HTTP 503",
       "consecutive_empty": 58,
       "last_item_count": 0,
       "last_ok": "2026-12-01T10:20:59.396497+00:00",
-      "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
+      "note": ""
     },
     {
       "publisher_id": "fornax",
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-01T10:20:38.828433+00:00",
+      "last_ok": "2026-12-02T17:12:00.487454+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-01T10:20:51.707006+00:00",
+      "last_ok": "2026-12-02T17:12:11.205519+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-01T10:21:32.829168+00:00",
-    "sites_ok": 30,
-    "sites_failed": 3,
-    "new_count": 20
+    "finished_at": "2026-12-02T17:13:38.551944+00:00",
+    "sites_ok": 27,
+    "sites_failed": 6,
+    "new_count": 1
   }
 }
