@@ -1,7 +1,217 @@
 {
-  "generated_at": "2026-12-03T21:18:41.886317+00:00",
-  "total": 1198,
+  "generated_at": "2026-12-04T10:54:18.673474+00:00",
+  "total": 1219,
   "items": [
+    {
+      "key": "f55960e42bd84760b47f82f66f5f2f8254797f08",
+      "publisher": "foster music (フォスターミュージック)",
+      "publisher_id": "foster",
+      "title": "(2026/12/09発売)トロピカルカフェ~リゾート地で(3~4重奏, opt.ピアノ, 打楽器):三浦真理 arr. 白石佳軌 [フルート3重奏]",
+      "url": "https://www.fostermusic.jp/products/detail/11921",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:39.880900+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "434f45d3d41a1cb071d5e5680fd6f177726c10f8",
+      "publisher": "foster music (フォスターミュージック)",
+      "publisher_id": "foster",
+      "title": "(2026/12/09発売)トロピカルカフェ~リゾート地で(opt.ピアノ, 打楽器):三浦真理 arr. 水科克夫 [サクソフォン4重奏]",
+      "url": "https://www.fostermusic.jp/products/detail/11922",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:39.880900+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "960d3b228449d0001900c925ea7faa1064d24a7b",
+      "publisher": "foster music (フォスターミュージック)",
+      "publisher_id": "foster",
+      "title": "(2026/12/09発売)トロピカルカフェ~リゾート地で(打楽器3-5重奏):三浦真理 arr. 新野将之 [打楽器3重奏]",
+      "url": "https://www.fostermusic.jp/products/detail/11923",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:39.880900+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "5ecf8ed60ffd7fc42934132e9c480cff2cb8aed2",
+      "publisher": "foster music (フォスターミュージック)",
+      "publisher_id": "foster",
+      "title": "(2026/12/09発売)トロピカルカフェ~リゾート地で:三浦真理 arr. 水科克夫 [吹奏楽中編成]",
+      "url": "https://www.fostermusic.jp/products/detail/11924",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:39.880900+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "b9b25692c71af64a1b11a517e24d4fc68449f28a",
+      "publisher": "foster music (フォスターミュージック)",
+      "publisher_id": "foster",
+      "title": "(2026/12/09発売)トロピカルカフェ~リゾート地で(3~4重奏, opt.ピアノ, 打楽器):三浦真理 arr. 白石佳軌 [クラリネット3重奏]",
+      "url": "https://www.fostermusic.jp/products/detail/11925",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:39.880900+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "4fca1570e42962ef6fee2f4f446d591410416870",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "ベストヒット・2026",
+      "url": "https://www.music8.com/products/detail213891.php",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:36.197235+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "ce4e57a394e127b092d71b6c39298330169f475a",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "ベスト・ソングス・コレクション2026",
+      "url": "https://www.music8.com/products/detail213890.php",
+      "published_at": "",
+      "first_seen": "2026-12-04T10:53:36.197235+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "3707edf0e3a315f563765f1077e4ed3e338c7171",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2026年12月中旬〜下旬 発送予定》[吹奏楽]レンタル譜 オラクル〜神からの天啓〜/Oracle(林大地)",
+      "url": "https://maestro-muse.com/?pid=195048913",
+      "published_at": "2026-12-03T14:36:50+09:00",
+      "first_seen": "2026-12-04T10:53:19.042218+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "324b32eb436f747fce404e8e8077d8ad653205f8",
+      "publisher": "メディエイトワークス",
+      "publisher_id": "mediate-works",
+      "title": "交響曲第1番(古典)作品25(SYMPHONIE CLASSIQUE)/吹奏楽",
+      "url": "https://m8w-music.com/?pid=195074298",
+      "published_at": "2026-12-04T14:35:08+09:00",
+      "first_seen": "2026-12-04T10:53:15.603830+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "d5eefd4fb5cbd55c158f23e8449a226e2b81c5b4",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "呪文とトッカータ(祈りとトッカータ) (バーンズ) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un22",
+      "published_at": "2026-12-04T13:59:01+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "bc502523cde87f2161c928a3bdab668f90868179",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "イエロー・マウンテン(デ・ハーン) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un1731",
+      "published_at": "2026-12-04T13:59:01+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "46a4b26009753af8e9dde04438c074a6639d2dd2",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "リンジーの歌(ボイセン) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un1730",
+      "published_at": "2026-12-04T13:59:01+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f096d156d0a12dd9637361055e4f6b43cf4e33c2",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "アメリカン・ジャズに敬礼(4曲メドレー) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/up123",
+      "published_at": "2026-12-04T13:59:08+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "cde347959bf7ad17db8afe0f245bcb5551d689a4",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "セント・トーマス(ソニー・ロリンズ)《輸入ジャズ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/uj176",
+      "published_at": "2026-12-04T13:59:08+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "c3853f8c7dab86d5fa1cedc3688baafbb7ddcdbb",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "リチャード・クレイダーマン・クリスマス曲集《輸入ピアノ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pnp3045",
+      "published_at": "2026-12-04T13:59:43+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "85fa0ae4412822069df24c2b44d4b581aa079eec",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ホール・ニュー・ワールド(ディズニー映画「アラジン」主題曲)(2パート) 輸入合唱楽譜",
+      "url": "https://www.gakufu.co.jp/products/crp430",
+      "published_at": "2026-12-04T14:00:57+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "7563202c72a9246c0586797d4be275f65e61d572",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ヴォルフ/51の歌曲選集(低声)(ペータース出版)《輸入声楽楽譜》",
+      "url": "https://www.gakufu.co.jp/products/voc1610",
+      "published_at": "2026-12-04T14:03:42+09:00",
+      "first_seen": "2026-12-04T10:53:14.068385+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "52ebc3596ab680f84ad13884bd4d211a54fa5c99",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "J-BEST'26 ~2026年J-POPベストヒッツスペシャルメドレー~〔Grade 3.5〕",
+      "url": "https://winds-score.com/products/wsd-00039",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "first_seen": "2026-12-04T10:53:13.144473+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "fb63ef2e02895acbda7fb1f108512d0e2e925f4c",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "J-BEST'26 ~2026年J-POPベストヒッツスペシャルメドレー~〔Grade 2.5(小編成)〕",
+      "url": "https://winds-score.com/products/sbd-00022",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "first_seen": "2026-12-04T10:53:13.144473+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4cb6c434765ad13d256ea9d43bcebeb432ad95f0",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "結び〔Grade 3〕",
+      "url": "https://winds-score.com/products/wsj-00189",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "first_seen": "2026-12-04T10:53:13.144473+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9c243bc415aaaa9524a462078eec3e83b1d72e3d",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "はたらくくるま〔Grade 3(フレックスバンド)〕",
+      "url": "https://winds-score.com/products/wsbf-00074",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "first_seen": "2026-12-04T10:53:13.144473+00:00",
+      "method": "feed"
+    },
     {
       "key": "f720b2dbf44eea52df900e82d6aa10ddc28eb910",
       "publisher": "音楽之友社",
@@ -9791,216 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:40.880630+00:00",
       "method": "listing"
-    },
-    {
-      "key": "13971e3ab080dc3d33105acdcbfc4f1da437b402",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "VIVANT <Main theme>",
-      "url": "https://www.music8.com/products/detail211643.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "2b022a88896f0c1e2c5a0d8c4d9269878a085e9c",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "パッヘルベルのカノン(2026年編曲)",
-      "url": "https://www.music8.com/products/detail211801.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "03e06734f8507e6889dd925704f4f9c6aadad3dc",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "Zoo",
-      "url": "https://www.music8.com/products/detail209560.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0454ae8a6e3d5f32deaa3fd9142904be7be0ef40",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "夜の踊り子【トランペット ソロ】",
-      "url": "https://www.music8.com/products/detail211671.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "763ba85c6b79332b055b28311c7b11b6be7a1868",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "夜の踊り子【アルトサックス ソロ】",
-      "url": "https://www.music8.com/products/detail211658.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "395d4a282a9143788afeea9251001128ef56eba2",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "夜の踊り子【クラリネット ソロ】",
-      "url": "https://www.music8.com/products/detail211664.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "540405fee8bc5a130c04d97ab91bc8c568a0eda6",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "夜の踊り子【フルート ソロ】",
-      "url": "https://www.music8.com/products/detail211666.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "31dc3a3bf9d27da73076646338930e3af2f11bfe",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "ボレロ",
-      "url": "https://www.music8.com/products/detail212303.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1ce9f17bf3b2e842c2e5e758ce3eebf32c413274",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "とてと",
-      "url": "https://www.music8.com/products/detail212302.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "09ac8423e62666c76a49111d818c792f811afefb",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "くつずれ",
-      "url": "https://www.music8.com/products/detail211798.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1de6086f8970e3f7f09d34a8e15a223dc8bae764",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "きよしこの夜・もろびとこぞりて【金管三重奏】",
-      "url": "https://www.music8.com/products/detail212464.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "dc0e8cb0c46a40433ef0f8b9df7a61864d971d29",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "きよしこの夜・もろびとこぞりて【ユーフォ・テューバ三重奏】",
-      "url": "https://www.music8.com/products/detail212463.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "478c830eeec90a9b8ccf256eb1f3042dbc32f19b",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "きよしこの夜・もろびとこぞりて【トロンボーン三重奏】",
-      "url": "https://www.music8.com/products/detail212462.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e7101ccdbd6002be5505c9fe935bed8f6a800b31",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "きよしこの夜・もろびとこぞりて【ホルン三重奏】",
-      "url": "https://www.music8.com/products/detail212461.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "fbc1baa925daf850bc71d387428b9d6fb144f9e1",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "きよしこの夜・もろびとこぞりて【トランペット三重奏】",
-      "url": "https://www.music8.com/products/detail212460.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "75612ef66b00d7c3ea825c6527d212e42872c132",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "天城越え",
-      "url": "https://www.music8.com/products/detail212305.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "55348f6f943d20ec4b9364a6a8bcbd35cbf67445",
-      "publisher": "music8 (ミュージックエイト)",
-      "publisher_id": "music8",
-      "title": "津軽海峡・冬景色",
-      "url": "https://www.music8.com/products/detail212304.php",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:40.880630+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "036dcd200765d6404384039f6d35f440b9ada753",
-      "publisher": "YMD MUSIC",
-      "publisher_id": "ymd",
-      "title": "音楽家も利用しやすい!YMDミュージック作品カタログ2026年8月号広告募集のご案内",
-      "url": "https://ymdmusic.jp/ymdblog/5690?utm_source=rss&utm_medium=rss&utm_campaign=%25e9%259f%25b3%25e6%25a5%25bd%25e5%25ae%25b6%25e3%2582%2582%25e5%2588%25a9%25e7%2594%25a8%25e3%2581%2597%25e3%2582%2584%25e3%2581%2599%25e3%2581%2584%25ef%25bc%2581ymd%25e3%2583%259f%25e3%2583%25a5%25e3%2583%25bc%25e3%2582%25b8%25e3%2583%2583%25e3%2582%25af%25e4%25bd%259c%25e5%2593%2581%25e3%2582%25ab%25e3%2582%25bf",
-      "published_at": "Thu, 18 Jun 2026 01:00:58 +0000",
-      "first_seen": "2026-10-06T16:20:38.488629+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "046e5f3becafe7bf83015ba20c3a63d9b49ad5b2",
-      "publisher": "YMD MUSIC",
-      "publisher_id": "ymd",
-      "title": "楽譜価格改定のご案内(2026年8月1日実施予定)",
-      "url": "https://ymdmusic.jp/ymdblog/5702?utm_source=rss&utm_medium=rss&utm_campaign=%25e6%25a5%25bd%25e8%25ad%259c%25e4%25be%25a1%25e6%25a0%25bc%25e6%2594%25b9%25e5%25ae%259a%25e3%2581%25ae%25e3%2581%2594%25e6%25a1%2588%25e5%2586%25852026%25e5%25b9%25b48%25e6%259c%25881%25e6%2597%25a5%25e5%25ae%259f%25e6%2596%25bd%25e4%25ba%2588%25e5%25ae%259a",
-      "published_at": "Wed, 01 Jul 2026 04:00:59 +0000",
-      "first_seen": "2026-10-06T16:20:38.488629+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "7dd521963df19c284786a1f1ab4e8abe2bc8ad96",
-      "publisher": "YMD MUSIC",
-      "publisher_id": "ymd",
-      "title": "設立10周年のご挨拶",
-      "url": "https://ymdmusic.jp/ymdblog/5811?utm_source=rss&utm_medium=rss&utm_campaign=%25e8%25a8%25ad%25e7%25ab%258b10%25e5%2591%25a8%25e5%25b9%25b4%25e3%2581%25ae%25e3%2581%2594%25e6%258c%25a8%25e6%258b%25b6",
-      "published_at": "Mon, 03 Aug 2026 01:00:52 +0000",
-      "first_seen": "2026-10-06T16:20:38.488629+00:00",
-      "method": "feed"
-    },
-    {
-      "key": "8190ea55f54ef078ba8e7ccbe3668858da8107d7",
-      "publisher": "YMD MUSIC",
-      "publisher_id": "ymd",
-      "title": "秋の特別出張:吹奏楽・楽器プレイヤーのための「音楽著作権講座」、3エリアで開催決定!",
-      "url": "https://ymdmusic.jp/ymdblog/5844?utm_source=rss&utm_medium=rss&utm_campaign=%25e7%25a7%258b%25e3%2581%25ae%25e7%2589%25b9%25e5%2588%25a5%25e5%2587%25ba%25e5%25bc%25b5%25ef%25bc%259a%25e5%2590%25b9%25e5%25a5%258f%25e6%25a5%25bd%25e3%2583%25bb%25e6%25a5%25bd%25e5%2599%25a8%25e3%2583%2597%25e3%2583%25ac%25e3%2582%25a4%25e3%2583%25a4%25e3%2583%25bc%25e3%2581%25ae%25e3%2581%259f%25e3%2582%2581%25e3%2581%25ae",
-      "published_at": "Fri, 21 Aug 2026 09:00:45 +0000",
-      "first_seen": "2026-10-06T16:20:38.488629+00:00",
-      "method": "feed"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-03T21:18:10.427404+00:00",
+      "last_ok": "2026-12-04T10:53:47.882278+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-03T21:18:00.218508+00:00",
+      "last_ok": "2026-12-04T10:53:37.392887+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:37.936890+00:00",
+      "last_ok": "2026-12-04T10:53:16.670947+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:39.083906+00:00",
+      "last_ok": "2026-12-04T10:53:17.799144+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 26,
+      "consecutive_empty": 27,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:18:38.840488+00:00",
+      "last_ok": "2026-12-04T10:54:16.013596+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-03T21:17:35.742373+00:00",
+      "last_ok": "2026-12-04T10:53:14.173598+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-03T21:17:53.748080+00:00",
+      "last_ok": "2026-12-04T10:53:31.354173+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:42.932534+00:00",
+      "last_ok": "2026-12-04T10:53:21.828462+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-03T21:17:34.832479+00:00",
+      "last_ok": "2026-12-04T10:53:13.147771+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-03T21:17:55.953175+00:00",
+      "last_ok": "2026-12-04T10:53:33.818120+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 22,
-      "last_ok": "2026-12-03T21:18:02.686327+00:00",
+      "last_ok": "2026-12-04T10:53:39.882476+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-03T21:17:58.937373+00:00",
+      "last_ok": "2026-12-04T10:53:36.198788+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 59,
+      "consecutive_empty": 60,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:18:41.846796+00:00",
+      "last_ok": "2026-12-04T10:54:18.645608+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 45,
-      "last_ok": "2026-12-03T21:18:11.832536+00:00",
+      "last_ok": "2026-12-04T10:53:49.546380+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-03T21:18:05.457768+00:00",
+      "last_ok": "2026-12-04T10:53:42.622065+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-03T21:18:33.082757+00:00",
+      "last_ok": "2026-12-04T10:54:09.739478+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-03T21:17:44.341100+00:00",
+      "last_ok": "2026-12-04T10:53:22.935442+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 60,
+      "consecutive_empty": 61,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:18:32.769077+00:00",
+      "last_ok": "2026-12-04T10:54:09.395086+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 59,
+      "consecutive_empty": 60,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:17:48.043050+00:00",
+      "last_ok": "2026-12-04T10:53:26.322559+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-03T21:18:37.797782+00:00",
+      "last_ok": "2026-12-04T10:54:14.972743+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 60,
+      "consecutive_empty": 61,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:18:36.138187+00:00",
+      "last_ok": "2026-12-04T10:54:12.801836+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-03T21:18:31.618715+00:00",
+      "last_ok": "2026-12-04T10:54:08.295005+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 48,
-      "last_ok": "2026-12-03T21:18:30.675443+00:00",
+      "last_ok": "2026-12-04T10:54:07.454140+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:40.148729+00:00",
+      "last_ok": "2026-12-04T10:53:19.055554+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:41.258347+00:00",
+      "last_ok": "2026-12-04T10:53:20.194004+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-03T21:17:36.637554+00:00",
+      "last_ok": "2026-12-04T10:53:15.605406+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 13,
-      "last_ok": "2026-12-03T21:18:06.974871+00:00",
+      "last_ok": "2026-12-04T10:53:44.543624+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 59,
+      "consecutive_empty": 60,
       "last_item_count": 0,
-      "last_ok": "2026-12-03T21:18:08.999074+00:00",
+      "last_ok": "2026-12-04T10:53:46.645362+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-03T21:17:50.094450+00:00",
+      "last_ok": "2026-12-04T10:53:28.142121+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-03T21:18:03.904465+00:00",
+      "last_ok": "2026-12-04T10:53:41.094172+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-03T21:18:41.847862+00:00",
+    "finished_at": "2026-12-04T10:54:18.646557+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 25
+    "new_count": 21
   }
 }
