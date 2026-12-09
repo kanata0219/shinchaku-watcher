@@ -1,7 +1,67 @@
 {
-  "generated_at": "2026-12-08T07:23:32.258278+00:00",
-  "total": 1251,
+  "generated_at": "2026-12-09T06:20:22.301340+00:00",
+  "total": 1257,
   "items": [
+    {
+      "key": "17f3e916e87f97bdf0c427803947d523a1fca388",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "【吹奏楽 楽譜】<br>トゥッリターナ <br>作曲:ジョヴァンニ・フォッダイ",
+      "url": "https://goldenheartspublications.com/?pid=195145684",
+      "published_at": "2026-12-09T11:14:55+09:00",
+      "first_seen": "2026-12-09T06:19:16.508263+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f6cd2637a02267e2479084a686c6ddabd8aa4e84",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "2026年ヒットメドレー 吹奏楽譜《12月25日発売》",
+      "url": "https://www.gakufu.co.jp/products/pop501",
+      "published_at": "2026-12-09T11:15:15+09:00",
+      "first_seen": "2026-12-09T06:19:13.274151+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "5ce7df88cd5f8fc042dffd79f92deb7e93e7b41f",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "シンフォニック・トリビュート「不屈の魂」~日本、そして世界の吹奏楽界の巨星・秋山紀夫先生に捧ぐ~(comp.デイヴィッド・R・ホルジンガー) 吹奏楽譜《1月15日発売》",
+      "url": "https://www.gakufu.co.jp/products/org138",
+      "published_at": "2026-12-09T11:15:24+09:00",
+      "first_seen": "2026-12-09T06:19:13.274151+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "24642561b6bca3ac7bc12dd68275cbff177da6f1",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "モンタナ・ファンファーレ(ドス) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un1733",
+      "published_at": "2026-12-09T11:15:35+09:00",
+      "first_seen": "2026-12-09T06:19:13.274151+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "1fb399e661b07a220a337c4c83e180087978b1f4",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ゴールデン・ジュビレーション(八木澤教司) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un1732",
+      "published_at": "2026-12-09T11:15:36+09:00",
+      "first_seen": "2026-12-09T06:19:13.274151+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "a3069cf7926616c360f049a2e31705e64823f41c",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "2026年ヒットメドレー フレックス楽譜《12月25日発売》",
+      "url": "https://www.gakufu.co.jp/products/flex303",
+      "published_at": "2026-12-09T11:17:54+09:00",
+      "first_seen": "2026-12-09T06:19:13.274151+00:00",
+      "method": "feed"
+    },
     {
       "key": "82703be5a63b082fe3cacd4b9c21d05f9f398ff9",
       "publisher": "YMD MUSIC",
@@ -9941,66 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:45.251298+00:00",
       "method": "listing"
-    },
-    {
-      "key": "3ab833d4b60eb4b048e1e5ae5b7a99cacc57c9b0",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "バレエ組曲「青銅の騎士」より:レインゴリト・グリエール arr. 石津谷治法 [吹奏楽大編成-レンタル譜]",
-      "url": "https://www.fostermusic.jp/products/detail/3693",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "4837a52cd5e2687be57b142beb6ec340e423ef35",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "マードックからの最後の手紙(2021年版):樽屋雅徳 [吹奏楽大編成-レンタル譜]",
-      "url": "https://www.fostermusic.jp/products/detail/11150",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c52ebc8092ea9c090bfb15c7f7855a779c3f7361",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "斐伊川に流るるクシナダ姫の涙:樽屋雅徳 [吹奏楽中編成-レンタル譜]",
-      "url": "https://www.fostermusic.jp/products/detail/6039",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "89ee79456e2c5662b67629ccb0d4d6bee04f6073",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "マードックからの最後の手紙(通常版):樽屋雅徳 [吹奏楽中編成-レンタル譜]",
-      "url": "https://www.fostermusic.jp/products/detail/1549",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "692d799cbf4dec77bc314d8399d038fc54ee52fa",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "ほらね、~合唱と吹奏楽のための~:松下耕 arr. 樽屋雅徳 [吹奏楽中編成]",
-      "url": "https://www.fostermusic.jp/products/detail/11895",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "af0bc42b6d88e84ae4bc05edbfbf1279a09026b2",
-      "publisher": "foster music (フォスターミュージック)",
-      "publisher_id": "foster",
-      "title": "ガイア・アナスタシス~マーラーへのオマージュ:樽屋雅徳 [吹奏楽大編成-レンタル譜]",
-      "url": "https://www.fostermusic.jp/products/detail/11896",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:45.251298+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-08T07:23:16.795655+00:00",
+      "last_ok": "2026-12-09T06:19:47.224029+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-08T07:23:08.258101+00:00",
+      "last_ok": "2026-12-09T06:19:36.635892+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:49.994624+00:00",
+      "last_ok": "2026-12-09T06:19:15.386869+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:50.722359+00:00",
+      "last_ok": "2026-12-09T06:19:16.509909+00:00",
       "note": ""
     },
     {
@@ -10053,10 +10053,10 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 0,
-      "last_item_count": 1,
-      "last_ok": "2026-12-08T07:23:30.458952+00:00",
-      "note": "差分検知: 内容を要確認"
+      "consecutive_empty": 1,
+      "last_item_count": 0,
+      "last_ok": "2026-12-09T06:20:19.793380+00:00",
+      "note": "変化なし"
     },
     {
       "publisher_id": "rocket-music",
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-08T07:22:48.590219+00:00",
+      "last_ok": "2026-12-09T06:19:13.275966+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-08T07:23:02.586319+00:00",
+      "last_ok": "2026-12-09T06:19:30.385882+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:53.552249+00:00",
+      "last_ok": "2026-12-09T06:19:21.124040+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-08T07:22:47.892542+00:00",
+      "last_ok": "2026-12-09T06:19:12.436128+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-08T07:23:04.850892+00:00",
+      "last_ok": "2026-12-09T06:19:32.393519+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 22,
-      "last_ok": "2026-12-08T07:23:10.121931+00:00",
+      "last_ok": "2026-12-09T06:19:39.219672+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-08T07:23:07.364020+00:00",
+      "last_ok": "2026-12-09T06:19:35.254296+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 64,
+      "consecutive_empty": 65,
       "last_item_count": 0,
-      "last_ok": "2026-12-08T07:23:32.223665+00:00",
+      "last_ok": "2026-12-09T06:20:22.296134+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 45,
-      "last_ok": "2026-12-08T07:23:17.895171+00:00",
+      "last_ok": "2026-12-09T06:19:48.507684+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-08T07:23:12.165191+00:00",
+      "last_ok": "2026-12-09T06:19:42.048406+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-08T07:23:25.094584+00:00",
+      "last_ok": "2026-12-09T06:19:56.512937+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-08T07:22:54.329675+00:00",
+      "last_ok": "2026-12-09T06:19:22.262919+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 65,
+      "consecutive_empty": 66,
       "last_item_count": 0,
-      "last_ok": "2026-12-08T07:23:24.680198+00:00",
+      "last_ok": "2026-12-09T06:19:56.025036+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 64,
+      "consecutive_empty": 65,
       "last_item_count": 0,
-      "last_ok": "2026-12-08T07:22:57.457104+00:00",
+      "last_ok": "2026-12-09T06:19:25.772412+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,17 +10208,17 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-08T07:23:29.830970+00:00",
+      "last_ok": "2026-12-09T06:20:18.760673+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
-      "last_error": null,
+      "last_error": "HTTP 502",
       "consecutive_empty": 65,
       "last_item_count": 0,
       "last_ok": "2026-12-08T07:23:28.220792+00:00",
-      "note": "変化なし"
+      "note": ""
     },
     {
       "publisher_id": "nexus",
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-08T07:23:23.974092+00:00",
+      "last_ok": "2026-12-09T06:19:54.870105+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 48,
-      "last_ok": "2026-12-08T07:23:22.910102+00:00",
+      "last_ok": "2026-12-09T06:19:54.000413+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:51.504596+00:00",
+      "last_ok": "2026-12-09T06:19:17.601522+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:52.359485+00:00",
+      "last_ok": "2026-12-09T06:19:18.770823+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-08T07:22:49.264062+00:00",
+      "last_ok": "2026-12-09T06:19:14.246102+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 13,
-      "last_ok": "2026-12-08T07:23:14.142574+00:00",
+      "last_ok": "2026-12-09T06:19:43.739791+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 64,
+      "consecutive_empty": 65,
       "last_item_count": 0,
-      "last_ok": "2026-12-08T07:23:15.690309+00:00",
+      "last_ok": "2026-12-09T06:19:45.905846+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-08T07:22:59.247196+00:00",
+      "last_ok": "2026-12-09T06:19:28.379608+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-08T07:23:10.994491+00:00",
+      "last_ok": "2026-12-09T06:19:40.464330+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-08T07:23:32.224564+00:00",
-    "sites_ok": 30,
-    "sites_failed": 3,
-    "new_count": 4
+    "finished_at": "2026-12-09T06:20:22.297217+00:00",
+    "sites_ok": 29,
+    "sites_failed": 4,
+    "new_count": 6
   }
 }
