@@ -1,7 +1,187 @@
 {
-  "generated_at": "2026-12-20T00:22:14.317833+00:00",
-  "total": 1352,
+  "generated_at": "2026-12-21T00:54:15.685510+00:00",
+  "total": 1370,
   "items": [
+    {
+      "key": "b010ec10cef2a8b171779a171f7222798c909ad0",
+      "publisher": "ASKS Winds",
+      "publisher_id": "asks-winds",
+      "title": "【Fl9】『組曲「ハーリ・ヤーノシュ」』フルートオーケストラ(フルート9重奏)譜/ \"Háry János Suite\" for Flute Orchestra (Notet)",
+      "url": "https://asks.shop/shopdetail/000000003175/",
+      "published_at": "",
+      "first_seen": "2026-12-21T00:53:34.266512+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "16459ceee1bb17bf6671efa8cab2e631de7d7dea",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "バッハ・インヴェンションとシンフォニア",
+      "url": "https://www.editionkawai.jp/item/detail/90123/",
+      "published_at": "",
+      "first_seen": "2026-12-21T00:53:26.757846+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "7adb6cf73f294ef49417e7f2e611c3a097fcdaec",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "大場陽子:「ベートーヴェン」~中級・32鍵 両手編~ ミニピアノで弾ける",
+      "url": "https://www.editionkawai.jp/item/detail/90792/",
+      "published_at": "",
+      "first_seen": "2026-12-21T00:53:26.757846+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "902a66bcc1e238d70da5e68a0b57b0fc27a3b583",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜】C.ドビュッシー作曲(小野寺真編曲):神秘劇「聖セバスティアンの殉教」より",
+      "url": "https://shop.transasia.jp/?pid=48850721",
+      "published_at": "2012-09-17T19:31:17+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "ba263ad0a22d9f8cd9fc572a35811bac801b0c65",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜】G.プッチーニ作曲(小野寺真編曲):歌劇「ラ・ボエーム」ハイライト",
+      "url": "https://shop.transasia.jp/?pid=51819132",
+      "published_at": "2012-11-16T20:17:35+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "cb5df3f320e3abcf09a1e9a004e529b6948281b8",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・中編成】G.プッチーニ作曲(小野寺真編曲):歌劇「トゥーランドット」ハイライツ",
+      "url": "https://shop.transasia.jp/?pid=51828334",
+      "published_at": "2012-11-17T04:35:49+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "7e235f6f7e89cabe96e8e51f41d7cb1bcca5b7ad",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜】福田洋介作曲:Dragon High",
+      "url": "https://shop.transasia.jp/?pid=54886143",
+      "published_at": "2013-02-04T20:12:38+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "48f0b6b8247c60f8fe3b8e8c3861205679a02493",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・中編成】G.ヴェルディ作曲(山里佐和子編曲):歌劇「椿姫」セレクション",
+      "url": "https://shop.transasia.jp/?pid=56934035",
+      "published_at": "2013-03-27T05:42:19+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4d0673ac9bf25d9ef270c504d64ee7529989f9ea",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・中編成】G.ガーシュウィン作曲( 山里佐和子編曲):ラプソディー・イン・ブルー",
+      "url": "https://shop.transasia.jp/?pid=57434887",
+      "published_at": "2013-04-08T11:29:48+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "db22fd43bb9f40ca6eb1a6c70c3012de60f43490",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・A.Saxと吹奏楽】C.ドビュッシー作曲 (小野寺真編曲):管弦楽とA.Sax.のための狂詩曲",
+      "url": "https://shop.transasia.jp/?pid=60127341",
+      "published_at": "2013-06-11T11:58:47+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "d0168a911059325d2de4c85e73f9b6374683a1f7",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【W.W8】チャイコフスキー作曲(今村愛紀編曲):弦楽六重奏曲「フィレンツェの思い出」より第4楽章",
+      "url": "https://shop.transasia.jp/?pid=60132582",
+      "published_at": "2013-06-11T13:40:44+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "1d40e48a9a2a4e3b3edf6529a56219195b1f67bb",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜】今村愛紀作曲:Summer Scape",
+      "url": "https://shop.transasia.jp/?pid=60132742",
+      "published_at": "2013-06-11T13:43:41+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "280a81024d64003ad44e7bbefdcc7b6b2673457c",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・Hrnと吹奏楽】W.A.モーツァルト作曲 (山里佐和子編曲): ホルン協奏曲第1番ニ長調",
+      "url": "https://shop.transasia.jp/?pid=60133092",
+      "published_at": "2013-06-11T13:49:36+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "6c5cdc2990b0162123874275619d8febaa518b51",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【販売譜】三國浩平作曲:3つのファンファーレ",
+      "url": "https://shop.transasia.jp/?pid=67890377",
+      "published_at": "2013-12-09T20:06:08+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "abd820878392f4c4d903ec38a167cae93d006765",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【販売譜】吹奏楽の一年 学校行事のための音楽集",
+      "url": "https://shop.transasia.jp/?pid=71052513",
+      "published_at": "2014-02-12T14:49:49+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "2182a6210d2b9d7f70ed53ca3a29853e4bb3e385",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・大編成】A.ボロディン作曲(石毛里佳編曲):歌劇「イーゴリ公」よりポロヴェツ人の踊り",
+      "url": "https://shop.transasia.jp/?pid=73256999",
+      "published_at": "2014-04-01T14:14:49+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "98f126f8c6725eef7d968f6e33a1c2aaac28281b",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜・大編成】M.ラヴェル作曲(山里佐和子編曲):ボレロ",
+      "url": "https://shop.transasia.jp/?pid=81221224",
+      "published_at": "2014-09-30T22:48:19+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4fd7ea0736fade769c8d4d084f94698a2b686a2f",
+      "publisher": "Trans Asia Music",
+      "publisher_id": "trans-asia",
+      "title": "【Rental譜】今村愛紀作曲:フリューリング 〜ドイツ名歌による幻想曲",
+      "url": "https://shop.transasia.jp/?pid=102555211",
+      "published_at": "2016-05-23T00:34:55+09:00",
+      "first_seen": "2026-12-21T00:52:56.138772+00:00",
+      "method": "feed"
+    },
     {
       "key": "d9c858f85b517094929d77263f846f4677bf707c",
       "publisher": "ベル・ミュージック・プレス",
@@ -9821,186 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:53.202524+00:00",
       "method": "listing"
-    },
-    {
-      "key": "434ebe7463444c4b481893b280c4810706eee2a2",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb12】『交響詩「フィンランディア」 』トロンボーン12重奏譜/ arr. Kan Nishida 〈Finlandia Tone Poem Op.26〉 Trombone Duo-dectet",
-      "url": "https://asks.shop/shopdetail/000000003150/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e7adab86a059586dec2bb466f9daab5a06ccf347",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Hrn4】『仮面舞踏会/少年隊』 ホルン四重奏譜 / MASQUERADE for Horn Quartet",
-      "url": "https://asks.shop/shopdetail/000000003151/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "bda9374818a0358ffb630494baff9107567498e8",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb8】『ルパン三世のテーマ’78』トロンボーン八重奏譜 西田幹編曲/ 〈Theme of LUPIN The 3rd '78〉arr. Kan Nishida Trombone Octet",
-      "url": "https://asks.shop/shopdetail/000000003152/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b6f222213c285fc35d0c7e1d1b14aa20450dc00c",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『ゲゲゲの鬼太郎』トロンボーン四重奏譜/ arr. Kan Nishida 〈GeGeGe no Kitaro〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003153/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "cfeb28eb4fe34ddc5e7e88a37de92c3fce4f8cdf",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『Summer/菊次郎の夏』トロンボーン四重奏譜 / 〈Summer〉arr. Kosei Murata Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003154/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "aac6994abcab1580a249a274b2156169f4dee351",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【HR5】『ホルン5重奏のための「森と水の風」Theme for Horest』ホルン五重奏/ comp. Kentaro Kobayashi 〈Breeze of Forest and Water〉 Horn Quintet",
-      "url": "https://asks.shop/shopdetail/000000003155/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "74f12e00ee430fbe67306cbe03016bd4e91d4cc3",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb3】『草競馬/フォスター』トロンボーン三重奏譜 / arr. Yusuke Murakami 〈Camptown Races〉 Trombone Trio",
-      "url": "https://asks.shop/shopdetail/000000003156/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0a66a47a87b135fa04864a2987e6204fa128e9ea",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Fl6】『TWILIGHT IN UPPER WEST/T-SQUARE』フルート六重奏譜/ \"TWILIGHT IN UPPER WEST\" for Flute Sextet",
-      "url": "https://asks.shop/shopdetail/000000003157/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0910aaa44d4c227f55a76c29c10a744a4d548339",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 明日のヒットメロディー'26-12",
-      "url": "https://shop.zen-on.co.jp/item/detail/768660/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "f5c9905a4bd1a2511278e9b4c711f2e3cd076122",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 大澤壽人:トランペット協奏曲",
-      "url": "https://shop.zen-on.co.jp/item/detail/899882/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e37c2dffe2366fe7a7317303e911b57b810b058e",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 大澤壽人:サクソフォン協奏曲",
-      "url": "https://shop.zen-on.co.jp/item/detail/899881/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e602211e4b5bd0f8ac1749b756f378ccd56c6da5",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 「声を使った音楽表現」がつなぐ学び",
-      "url": "https://shop.zen-on.co.jp/item/detail/860044/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "89c4272e114f3a7d28c85ba5e93c7e5baa56d523",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 田畠佑一:混声合唱組曲 一瞬の、かつ永遠の",
-      "url": "https://shop.zen-on.co.jp/item/detail/719561/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "fd1e44ee98d0c60e55cc88d43e8030da4818f9d0",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 川浦義広:混声合唱とピアノのための組曲 甃のうへ",
-      "url": "https://shop.zen-on.co.jp/item/detail/719455/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "a93be8bbbce80ded002f8668f0450ef06deed17a",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 寺嶋陸也:混声合唱とピアノのための 霧の夜に",
-      "url": "https://shop.zen-on.co.jp/item/detail/719454/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "15162e1f18f5e91c3f0b2bba67823f665087e5fc",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 大澤壽人:ピアノ五重奏曲 ハ短調",
-      "url": "https://shop.zen-on.co.jp/item/detail/590266/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "5012eabc2c952c65da93513a2f7850ccb538b7bf",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 ジャズるテナーサックス プラチナ・セレクション 第2版",
-      "url": "https://shop.zen-on.co.jp/item/detail/576113/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c27449aec0357b0071188e346d27d1e2b560dabb",
-      "publisher": "全音楽譜出版社",
-      "publisher_id": "zen-on",
-      "title": "2026年10月15日発売 ジャズるクラリネット プラチナ・セレクション 第2版",
-      "url": "https://shop.zen-on.co.jp/item/detail/576118/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:49.964702+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-20T00:21:48.770387+00:00",
+      "last_ok": "2026-12-21T00:53:34.268931+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-20T00:21:37.602349+00:00",
+      "last_ok": "2026-12-21T00:53:17.883549+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:18.143083+00:00",
+      "last_ok": "2026-12-21T00:52:46.740343+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:19.023729+00:00",
+      "last_ok": "2026-12-21T00:52:48.299255+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 4,
+      "consecutive_empty": 5,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:22:11.871918+00:00",
+      "last_ok": "2026-12-21T00:54:10.719789+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-20T00:21:14.897746+00:00",
+      "last_ok": "2026-12-21T00:52:42.383907+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-20T00:21:31.523267+00:00",
+      "last_ok": "2026-12-21T00:53:08.734446+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:22.688204+00:00",
+      "last_ok": "2026-12-21T00:52:56.141910+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-20T00:21:13.970833+00:00",
+      "last_ok": "2026-12-21T00:52:40.732926+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-20T00:21:33.732139+00:00",
+      "last_ok": "2026-12-21T00:53:11.247845+00:00",
       "note": ""
     },
     {
@@ -10108,8 +10108,8 @@
       "publisher": "foster music (フォスターミュージック)",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 22,
-      "last_ok": "2026-12-20T00:21:39.980201+00:00",
+      "last_item_count": 19,
+      "last_ok": "2026-12-21T00:53:21.536201+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-20T00:21:36.684467+00:00",
+      "last_ok": "2026-12-21T00:53:15.562097+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 76,
+      "consecutive_empty": 77,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:22:14.311574+00:00",
+      "last_ok": "2026-12-21T00:54:15.678255+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 45,
-      "last_ok": "2026-12-20T00:21:49.921516+00:00",
+      "last_ok": "2026-12-21T00:53:36.305257+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-20T00:21:43.815685+00:00",
+      "last_ok": "2026-12-21T00:53:26.760786+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-20T00:22:04.247480+00:00",
+      "last_ok": "2026-12-21T00:53:58.439449+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-20T00:21:23.772340+00:00",
+      "last_ok": "2026-12-21T00:52:57.942444+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 77,
+      "consecutive_empty": 78,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:22:03.869495+00:00",
+      "last_ok": "2026-12-21T00:53:57.348162+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 76,
+      "consecutive_empty": 77,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:21:26.868087+00:00",
+      "last_ok": "2026-12-21T00:53:01.661811+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-20T00:22:10.190617+00:00",
+      "last_ok": "2026-12-21T00:54:08.959848+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 76,
+      "consecutive_empty": 77,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:22:07.805566+00:00",
+      "last_ok": "2026-12-21T00:54:04.697563+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-20T00:22:02.766736+00:00",
+      "last_ok": "2026-12-21T00:53:55.141742+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 47,
-      "last_ok": "2026-12-20T00:22:02.017718+00:00",
+      "last_ok": "2026-12-21T00:53:53.686466+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:20.149982+00:00",
+      "last_ok": "2026-12-21T00:52:51.186457+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:21.137489+00:00",
+      "last_ok": "2026-12-21T00:52:52.850629+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-20T00:21:16.195817+00:00",
+      "last_ok": "2026-12-21T00:52:44.454059+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 23,
-      "last_ok": "2026-12-20T00:21:45.417331+00:00",
+      "last_ok": "2026-12-21T00:53:29.173211+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 76,
+      "consecutive_empty": 77,
       "last_item_count": 0,
-      "last_ok": "2026-12-20T00:21:47.377315+00:00",
+      "last_ok": "2026-12-21T00:53:32.168197+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-20T00:21:28.387427+00:00",
+      "last_ok": "2026-12-21T00:53:04.314972+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-20T00:21:41.769979+00:00",
+      "last_ok": "2026-12-21T00:53:23.534911+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-20T00:22:14.312646+00:00",
+    "finished_at": "2026-12-21T00:54:15.679697+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 3
+    "new_count": 18
   }
 }
