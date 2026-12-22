@@ -1,7 +1,287 @@
 {
-  "generated_at": "2026-12-21T00:54:15.685510+00:00",
-  "total": 1370,
+  "generated_at": "2026-12-22T02:59:20.219604+00:00",
+  "total": 1398,
   "items": [
+    {
+      "key": "3624743ca19a59203bc30ebb109f46bd728ee458",
+      "publisher": "ベル・ミュージック・プレス",
+      "publisher_id": "bell-music",
+      "title": "É÷¤Ë¤Ê¤ë",
+      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=089467",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:59:08.191581+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "7c00c1ca8da5597c8b55fe239028e1bbe4c40a4d",
+      "publisher": "ベル・ミュージック・プレス",
+      "publisher_id": "bell-music",
+      "title": "It Don't Mean a Thing",
+      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=089614",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:59:08.191581+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "d55bb61a981d00d6a307793c7c59e65e9b40699b",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "Yes! 東京",
+      "url": "https://www.music8.com/products/detail214178.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "e64a14ac6b499fcc131a4dd626db691b762b768e",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "結び",
+      "url": "https://www.music8.com/products/detail214180.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "d7669a5e65a1f81934152ddf5fb1610b90c9eecd",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "結び",
+      "url": "https://www.music8.com/products/detail214179.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "637609476350b62cef45e79a02808cd011bb316b",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "Yes! 東京",
+      "url": "https://www.music8.com/products/detail214177.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "8aa94c8a9a6959d9e4766bfe3e040dec188bc7ee",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "咲き誇れ",
+      "url": "https://www.music8.com/products/detail214756.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "ec6daae1515a0bb89745636df22b654cc4ff9c61",
+      "publisher": "music8 (ミュージックエイト)",
+      "publisher_id": "music8",
+      "title": "僕のこと",
+      "url": "https://www.music8.com/products/detail214755.php",
+      "published_at": "",
+      "first_seen": "2026-12-22T02:58:49.105828+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "638bb3013055d3259f0dc192c9dc433d9f05c4bd",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ハンガリー民謡「くじゃく」による変奏曲 / 作曲:コダーイ 編曲:コベル (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195359768",
+      "published_at": "2026-12-22T10:57:24+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "aed510c890db39421a652a9db0196769ade8075c",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 「くじゃく」による変奏曲 / 作曲:コダーイ 編曲:コベル (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195359769",
+      "published_at": "2026-12-22T10:57:24+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "505f92b227918321075e30b73cde49113ae0b90f",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 未完成ソナタ / 作曲:ミハイル・グリンカ (アルト・サクソフォーン&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195359770",
+      "published_at": "2026-12-22T10:57:24+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "116008136d215219809ec2d56d7de8d3e2d5e3aa",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 歌劇「アンドレア・シェニエ」よりフィナーレ / 作曲:ジョルダーノ (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195359772",
+      "published_at": "2026-12-22T10:57:25+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9242769bc44ab390aa8719efebfdf2bc5942c9b2",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 歌劇「アンドレア・シェニエ」よりフィナーレ / 作曲:ジョルダーノ (吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=195359773",
+      "published_at": "2026-12-22T10:57:25+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "b8a880d292b42031c6306502f6c8f681a9b40d50",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ヴァルス・カプリース / 作曲:H.L.クラーク (トランペット&吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=195359774",
+      "published_at": "2026-12-22T10:57:25+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "c4b69b5a24761fdb6362d536d15a2b01e20d1e35",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ヴァルドレス / 作曲:ヨハネス・ハンセン 編曲:バイナム (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195359775",
+      "published_at": "2026-12-22T10:57:26+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "6b3236fb4a303a537f5fdd95dd99d258f384abbc",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ホタ・アラゴネーサによる華麗な奇想曲 / 作曲:グリンカ 編曲:シンス (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195359776",
+      "published_at": "2026-12-22T10:57:26+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "7c3012b493667e83409adf80fada58cb98a99535",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ホタ・アラゴネーサによる華麗な奇想曲 / グリンカ 編曲:シンス (吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=195359777",
+      "published_at": "2026-12-22T10:57:27+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "e1196d9235247ff8b995d32b4ff886a0a18bb753",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 歌劇「マメーリ」間奏曲 / 作曲:レオンカヴァッロ 編曲:ファリーナ (吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=195359778",
+      "published_at": "2026-12-22T10:57:27+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "6f7f820b2c8644696a159a058d6946c038dcfc01",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ガランタ舞曲 / 作曲:ゾルタン・コダーイ 編曲:ヨス・ファンデブラーク (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195359779",
+      "published_at": "2026-12-22T10:57:27+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "14f3b0cee142d026962472fe4db18228471ddd29",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ガランタ舞曲 / 作曲:コダーイ 編曲:ファンデブラーク (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195359780",
+      "published_at": "2026-12-22T10:57:28+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4c67cc2c53161712d508e813eaeeaa52423b85df",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ポルカ / 作曲:ミリイ・バラキレフ 編曲:グレゴール・コヴァチッチ (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195359782",
+      "published_at": "2026-12-22T10:57:28+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "eddffd700995489b081b5519288f36d1580b1eab",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ポルカ / 作曲:ミリイ・バラキレフ 編曲:グレゴール・コヴァチッチ (吹奏楽)(スコア+パート譜)",
+      "url": "https://goldenheartspublications.com/?pid=195359783",
+      "published_at": "2026-12-22T10:57:28+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "fd5c94ee129b422351454d4697e89da93f9a4d2d",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) シシュポス 1971 / 作曲:ウィリアム・P・ラザム (アルト・サクソフォーン&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195359784",
+      "published_at": "2026-12-22T10:57:29+09:00",
+      "first_seen": "2026-12-22T02:58:29.911513+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "42bc0774cd3f84a6bf7488aff0ef7b8b6ee72b19",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ウッドランド序曲(バルメイジズ) 吹奏楽譜",
+      "url": "https://www.gakufu.co.jp/products/un1735",
+      "published_at": "2026-12-21T11:10:01+09:00",
+      "first_seen": "2026-12-22T02:58:26.455831+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "5bf398c3f5eb454b57cee2b96572f0d934277fd3",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "パーカッションのための組曲(オストリング)【打楽器四重奏】《輸入打楽器アンサンブル》",
+      "url": "https://www.gakufu.co.jp/products/ap80",
+      "published_at": "2026-12-21T11:10:25+09:00",
+      "first_seen": "2026-12-22T02:58:26.455831+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "499d4b206a27918be7ad0450fd668a70794a6d89",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ムソルグスキー/展覧会の絵【ドーヴァー出版】《輸入ピアノ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pnc1070",
+      "published_at": "2026-12-21T11:10:33+09:00",
+      "first_seen": "2026-12-22T02:58:26.455831+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "16f45e8ad721071c3613b642a34a2c91c69c3b03",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ディズニー・オール・タイム・チャート・ヒッツ(28曲収録)《輸入ピアノ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pnp5172",
+      "published_at": "2026-12-21T11:10:36+09:00",
+      "first_seen": "2026-12-22T02:58:26.455831+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "dcefd4f8791c5b90650dfea7949f2495fdc117e6",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "オペラ座の怪人メドレー(カラオケCD) 輸入合唱用CD",
+      "url": "https://www.gakufu.co.jp/products/crp83",
+      "published_at": "2026-12-21T11:12:19+09:00",
+      "first_seen": "2026-12-22T02:58:26.455831+00:00",
+      "method": "feed"
+    },
     {
       "key": "b010ec10cef2a8b171779a171f7222798c909ad0",
       "publisher": "ASKS Winds",
@@ -9721,286 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:53.202524+00:00",
       "method": "listing"
-    },
-    {
-      "key": "829528a91d1ceba214a582bba0a4d9ce69b51478",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Hr5】『エル・カミーノ・レアル』ホルン五重奏譜",
-      "url": "https://asks.shop/shopdetail/000000000501/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e75e6cd80e3c1618cc5c8f692b8b4d44ef8c9fb1",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb3】『Sketches』トロンボーン三重奏",
-      "url": "https://asks.shop/shopdetail/000000001681/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "a9429bdf0dd1e22c64ec33c43720322c64252f39",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】リード調整砥石 Cherry Reed Conditioner 『♭ふらっ砥スティック「ペンタイプ」【尖砥〜せんと〜】』 “Flat Stick” Wood winds Reed Resurfacer Stick Type",
-      "url": "https://asks.shop/shopdetail/000000002509/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b7190610b6ae6e9f1cb35ae7bf215a90f47030c3",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】リード調整砥石 Cherry Reed Conditioner 『♭ふらっ砥』「粗いタイプの大きいサイズ」 【Moderato115x38x16】 “Flat” Moderato 115x38x16 Wood winds Reed Resurfacer",
-      "url": "https://asks.shop/shopdetail/000000002726/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "9e06429ed17003f83979aba4434a622759baa063",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】リード調整砥石 Cherry Reed Conditioner 『♭ふらっ砥』「粗いタイプ」 【Moderato100x25x13】 “Flat” Moderato 100x25x13 Wood winds Reed Resurfacer",
-      "url": "https://asks.shop/shopdetail/000000002508/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "068df572bbe9d7a1f5cfe94bf993eff5d0052212",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】『♭ふらっ砥』「細かいタイプの大きいサイズ」 【Brillante115x38x16】 “Flat” Brillante 115x38x16 リード調整砥石 Cherry Reed Conditioner / Wood winds Reed Resurfacer",
-      "url": "https://asks.shop/shopdetail/000000002507/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "7a3cbcb620b72695441625ec37b9bc869e7c6417",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】リード調整砥石 Cherry Reed Conditioner 『♭ふらっ砥』「細かいタイプ」 【Brillante100x25x13】 一番人気! “Flat” Brillante 100x25x13 Wood winds Reed Resurfacer",
-      "url": "https://asks.shop/shopdetail/000000002506/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "31c3440f13fe220d3fb3838e9aa8708c0a531ed0",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹中】『サイボーグ009オープニングテーマ「誰がために」』吹奏楽中編成",
-      "url": "https://asks.shop/shopdetail/000000001506/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e4ed606eb710cfbffb04deaedad90309e887f837",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【金6】『アルメニアンダンス・パート I 』金管六重奏譜",
-      "url": "https://asks.shop/shopdetail/000000001685/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "647353b0beac8c70f1a319fd9c0999367b530f02",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹極小】『オーディナリー・マーチ』2010年度全日本吹奏楽コンクール課題曲 吹奏楽小編成譜 【12-pieces Winds】シリーズ",
-      "url": "https://asks.shop/shopdetail/000000001877/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e042e708cb73425273899211b51f877097bd548e",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹小】『春の猟犬/The Hounds of Spring』吹奏楽小編成",
-      "url": "https://asks.shop/shopdetail/000000002037/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "00664fe6e5e0c525d8c2ac327883cee4eede9224",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹極小】『サイボーグ009初代主題歌「赤いマフラー」』吹奏楽極小編成譜",
-      "url": "https://asks.shop/shopdetail/000000002070/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "93d5fd6b5b455546044d370ff799aa24b4903ccb",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹極小】『能登半島/石川さゆり』吹奏楽極小編成譜",
-      "url": "https://asks.shop/shopdetail/000000002077/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "229c8ccfc7e764b13dcc2ee734e9b1696fe7a434",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『旅立ちの日に』トロンボーン四重奏",
-      "url": "https://asks.shop/shopdetail/000000002079/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "74e3fc220398efdf9e6b17bd6e3850639edb1231",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹極小】『カルボニック・ワルツ〜 ミニウインドアンサンブルのための 』吹奏楽小編成譜 【12-pieces Winds】シリーズ",
-      "url": "https://asks.shop/shopdetail/000000002082/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "8a57b89dbbe1e49f875008241941664857af639a",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【基本当日出荷!】リード調整砥石 Cherry Reed Conditioner 『♭♭ふらっ砥(だぶるふらっと)』「細かい・粗いの両方使えるタイプ」 “Double Flat” Wood winds Reed Resurfacer",
-      "url": "https://asks.shop/shopdetail/000000003112/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c7703bada4b8a3207e8ea493dc8d3330c2c60a5c",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb3】『人生のメリーゴーランド/ハウルの動く城』トロンボーン三重奏 / arr. dRoiD 〈Merry-Go-Round of Life / Howl's Moving Castle〉 Trombone Trio",
-      "url": "https://asks.shop/shopdetail/000000003137/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b24793bf8cf55030fb8ebbdfcfc2daa03e3fbada",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "超撥水TUBAソフトケース用レインキャップ「てゅーばのぼうし」",
-      "url": "https://asks.shop/shopdetail/000000003139/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e3fa5efcdc1f5192cdfe674baecbaef21a1adf8b",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【吹小】『Wisdom 〜Concert march for Wind band〜』吹奏楽小・中編成/Hiroki Takahashi 〈Concert march for Wind band \"Wisdom\"〉 for Small or \"Medium-sized Wind Ensemble",
-      "url": "https://asks.shop/shopdetail/000000003140/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "252238b9d0c215a023fbddafb296375215d5fe1f",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Pf3】『津軽海峡・冬景色』 ピアノトリオ(Fl,Euph,Pf)譜/ arr. Tomoko Nagakubo 〈Tsugaru Kaikyo Huyugeshiki〉 Piano Trio (Fl,Euph,Pf)",
-      "url": "https://asks.shop/shopdetail/000000003141/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "36005289d06a9f020c309d2528a7576cafbaff32",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『ピアノソナタ8番「悲愴」第二楽章/ベートーヴェン』トロンボーン四重奏譜 / arr. Hiroyuki Odagiri 〈Beethoven - Pathetique Piano Sonata No.8 Op.13-2〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003142/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "63c25bbc67f86e259877a50c7fa03daeed765b21",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『あなたが側に居て下さるなら/J.Sバッハ』トロンボーン四重奏譜 / arr. Hiroyuki Odagiri 〈Bist du bei mir BWV508〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003143/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "fe559151d4f94a9554d3ed4de06636b9f71380d4",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『ある恋の物語 Historia De Un Amor』トロンボーン四重奏譜/ arr. Kan Nishida 〈Historia De Un Amor〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003144/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "068c06828f5bc64a7e46e64cb508986c32176b8a",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『ウエスト Once Upon A Time in The West/モリコーネ』トロンボーン四重奏譜/ arr. Kan Nishida 〈Once Upon A Time in The West〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003145/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "684725e20808566154de942c87c9a73f1e6cf71a",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Fl8】『カルメン組曲』 フルート八重奏譜 / arr. Ryohei Yamada \"Carmen Suite\" for Flute Octet",
-      "url": "https://asks.shop/shopdetail/000000003146/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "7eeb7cda8e8b61044bc5709d79b4ab8e8eb6de6d",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【CL5】『JINー仁ー Main Title』クラリネット五重奏/ arr. K. Watanave 〈JIN Main Title〉 Clarinet Quintet",
-      "url": "https://asks.shop/shopdetail/000000003147/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "24d7f3667e846cf3dae81d5f340bb1614c13dcae",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Sax5】『Dessin #3』 サキソフォン五重奏譜/ Mizuki Yanagawa 〈Dessin #3〉 Saxophone Quintet",
-      "url": "https://asks.shop/shopdetail/000000003148/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c74589298a711d3e0ad715150f926afaeb813c3f",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『Cachita(カチータ)』トロンボーン四重奏譜/ arr. Kan Nishida 〈Cachita〉 Trombone Quartet",
-      "url": "https://asks.shop/shopdetail/000000003149/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-21T00:53:34.268931+00:00",
+      "last_ok": "2026-12-22T02:59:01.052755+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-21T00:53:17.883549+00:00",
+      "last_ok": "2026-12-22T02:58:50.471502+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:46.740343+00:00",
+      "last_ok": "2026-12-22T02:58:28.854691+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:48.299255+00:00",
+      "last_ok": "2026-12-22T02:58:29.914063+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 5,
+      "consecutive_empty": 6,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:54:10.719789+00:00",
+      "last_ok": "2026-12-22T02:59:17.524718+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-21T00:52:42.383907+00:00",
+      "last_ok": "2026-12-22T02:58:26.457961+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-21T00:53:08.734446+00:00",
+      "last_ok": "2026-12-22T02:58:42.037004+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:56.141910+00:00",
+      "last_ok": "2026-12-22T02:58:34.177683+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-21T00:52:40.732926+00:00",
+      "last_ok": "2026-12-22T02:58:25.426840+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-21T00:53:11.247845+00:00",
+      "last_ok": "2026-12-22T02:58:46.708535+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 19,
-      "last_ok": "2026-12-21T00:53:21.536201+00:00",
+      "last_ok": "2026-12-22T02:58:52.674647+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-21T00:53:15.562097+00:00",
+      "last_ok": "2026-12-22T02:58:49.108216+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 77,
+      "consecutive_empty": 78,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:54:15.678255+00:00",
+      "last_ok": "2026-12-22T02:59:20.213240+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10144,8 +10144,8 @@
       "publisher": "オクタヴィア・レコード",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 45,
-      "last_ok": "2026-12-21T00:53:36.305257+00:00",
+      "last_item_count": 10,
+      "last_ok": "2026-12-22T02:59:02.344458+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-21T00:53:26.760786+00:00",
+      "last_ok": "2026-12-22T02:58:55.761638+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-21T00:53:58.439449+00:00",
+      "last_ok": "2026-12-22T02:59:10.352709+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-21T00:52:57.942444+00:00",
+      "last_ok": "2026-12-22T02:58:35.348231+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 78,
+      "consecutive_empty": 79,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:53:57.348162+00:00",
+      "last_ok": "2026-12-22T02:59:09.796949+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 77,
+      "consecutive_empty": 78,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:53:01.661811+00:00",
+      "last_ok": "2026-12-22T02:58:37.804115+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-21T00:54:08.959848+00:00",
+      "last_ok": "2026-12-22T02:59:16.306922+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 77,
+      "consecutive_empty": 78,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:54:04.697563+00:00",
+      "last_ok": "2026-12-22T02:59:13.953336+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-21T00:53:55.141742+00:00",
+      "last_ok": "2026-12-22T02:59:08.845433+00:00",
       "note": ""
     },
     {
@@ -10234,8 +10234,8 @@
       "publisher": "ベル・ミュージック・プレス",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 47,
-      "last_ok": "2026-12-21T00:53:53.686466+00:00",
+      "last_item_count": 49,
+      "last_ok": "2026-12-22T02:59:08.194094+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:51.186457+00:00",
+      "last_ok": "2026-12-22T02:58:31.001994+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:52.850629+00:00",
+      "last_ok": "2026-12-22T02:58:32.099185+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-21T00:52:44.454059+00:00",
+      "last_ok": "2026-12-22T02:58:27.522844+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 23,
-      "last_ok": "2026-12-21T00:53:29.173211+00:00",
+      "last_ok": "2026-12-22T02:58:57.350931+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 77,
+      "consecutive_empty": 78,
       "last_item_count": 0,
-      "last_ok": "2026-12-21T00:53:32.168197+00:00",
+      "last_ok": "2026-12-22T02:58:59.787724+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-21T00:53:04.314972+00:00",
+      "last_ok": "2026-12-22T02:58:39.768014+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-21T00:53:23.534911+00:00",
+      "last_ok": "2026-12-22T02:58:53.987195+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-21T00:54:15.679697+00:00",
+    "finished_at": "2026-12-22T02:59:20.214315+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 18
+    "new_count": 28
   }
 }
