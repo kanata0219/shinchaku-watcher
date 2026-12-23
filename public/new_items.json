@@ -1,7 +1,277 @@
 {
-  "generated_at": "2026-12-22T02:59:20.219604+00:00",
-  "total": 1398,
+  "generated_at": "2026-12-23T01:56:20.113788+00:00",
+  "total": 1425,
   "items": [
+    {
+      "key": "8794701cd0b60521442fcc85d3eceac4ad8af844",
+      "publisher": "ベル・ミュージック・プレス",
+      "publisher_id": "bell-music",
+      "title": "Motor Trip [PDF3ÚÉè]",
+      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=900028",
+      "published_at": "",
+      "first_seen": "2026-12-23T01:56:08.020063+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "a80f65bf94a6553b4ba329caf4c593d3c159df14",
+      "publisher": "ゼーレ弦楽器工房",
+      "publisher_id": "seele",
+      "title": "スピロコア High C",
+      "url": "https://seele.ocnk.net/product/722",
+      "published_at": "2026-12-22T21:58:18+09:00",
+      "first_seen": "2026-12-23T01:55:31.940571+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "42abdef4ad8bda3d2d9d5140f3cb647aed63a176",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "エルガー/弦楽セレナード ホ短調 op.20(第1ヴァイオリンパート譜)(原典版/ヘンレ社)《輸入ヴァイオリン楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts186",
+      "published_at": "2026-12-22T15:16:23+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "44c0cb38e5d8b09944b173991fa60e6e978f84dd",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(コントラバスパート譜)(原典版/ヘンレ社)《輸入コントラバス楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts184",
+      "published_at": "2026-12-22T15:16:23+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9ba7e5be647ced4a898560cedcc441cb0f3f62ab",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(チェロパート譜)(原典版/ヘンレ社)《輸入チェロ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts183",
+      "published_at": "2026-12-22T15:16:23+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "bb23ff26b799ac434c705b6b86e2921653c16eb0",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(ヴィオラパート譜)(原典版/ヘンレ社)《輸入ヴィオラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts182",
+      "published_at": "2026-12-22T15:16:23+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "e8ba38b5f2525f78bc3fae08fb4cf66f5208e6fd",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(第2ヴァイオリンパート譜)(原典版/ヘンレ社)《輸入ヴァイオリン楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts181",
+      "published_at": "2026-12-22T15:16:23+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "0d9e18d6d4531d3a5e3fa16d08c996ad326f8842",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(第1ヴァイオリンパート譜)(原典版/ヘンレ社)《輸入ヴァイオリン楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts180",
+      "published_at": "2026-12-22T15:16:24+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "667535bfa5456a99fbd5d1c71ea7b6131eaa19dc",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "ドヴォルザーク/弦楽セレナード ホ長調 op.22(弦楽器パート譜セット)(原典版/ヘンレ社)《輸入オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts179",
+      "published_at": "2026-12-22T15:16:24+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "69b0ddf1d54ad20004748ca1eaa6c8c18a0d77dc",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(弦楽パート譜セット)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts178",
+      "published_at": "2026-12-22T15:16:24+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "25ba4a6c11409e7be8072216248e2e1a02d0840a",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(コントラバスパート譜)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts177",
+      "published_at": "2026-12-22T15:16:25+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "8909f05fddaa841da091e95746e5e827c0a9dc29",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(ヴィオラパート譜)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts175",
+      "published_at": "2026-12-22T15:16:25+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9808ee3f841d25db9de0929150481d172b89bdae",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(チェロパート譜)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts176",
+      "published_at": "2026-12-22T15:16:25+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4054205c34d0b96e2d9fe27be69c8f4bb63bb0ba",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(第1ヴァイオリンパート譜)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts173",
+      "published_at": "2026-12-22T15:16:25+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "198d5b557b7f13b2278ab31e96701a2fbfc55295",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "チャイコフスキー/弦楽セレナード ハ長調 op.48(第2ヴァイオリンパート譜)(原典版/ヘンレ社)《輸入弦楽オーケストラ楽譜》",
+      "url": "https://www.gakufu.co.jp/products/pts174",
+      "published_at": "2026-12-22T15:16:25+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "ce2b319f96e87f0b7f2044705c20853c4d01678f",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】五線ノート M(ミュージック・ジャーナル)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8029",
+      "published_at": "2026-12-22T15:16:32+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "b70309afc518e4c959bd5b2f5c626df41993c966",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】デコレーションマグネット(ドビュッシー)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8027",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "1050b0bf990d632a2e77cfd15af3f18b26bb94ee",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】楽譜刻印原版(ベートーヴェン/木製プレート付き)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8025",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "6cb03e7e7722b7cd431297dd23e53465c948e1e6",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】ヘンレ・メモリー(楽器/カードゲーム)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8026",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "093a4b70ec19bd729c7a95918dd91abb99917e91",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】デコレーションマグネット(ラフマニノフ)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8028",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9bbcf157bad7d9e5d3e3371ca3638386990f64e6",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】クラフト紙製ペーパーバッグ(持ち手なし)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8024",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "3f5741aaf60fefc8b23ae326342ac91e1a34f8c6",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】マグカップ(磁器製)《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8023",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "3c5070656ce8d7efb58ae66fdf604c17f5713845",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】二つ折りグリーティングカード「Musical terms」《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8021",
+      "published_at": "2026-12-22T15:16:33+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "ec50df806e7b8c9208be883d667628514c1a2fa0",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】二つ折りグリーティングカード「Dynamic markings」《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8022",
+      "published_at": "2026-12-22T15:16:34+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "d99a4e7ec1dad2db15a0a82658b662cf5c89a3d9",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】二つ折りグリーティングカード「Music」《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8020",
+      "published_at": "2026-12-22T15:16:34+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "94b0a1125d17f9f54ae40b1b77362321fee1a91f",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】ペーパートートバッグ《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8019",
+      "published_at": "2026-12-22T15:16:34+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "e377b2c9a9dafe29db61142a1d77b2e51b3cb568",
+      "publisher": "ROCKET MUSIC (ロケットミュージック)",
+      "publisher_id": "rocket-music",
+      "title": "【Henle社】楽譜彫版プレート《ヘンレ社輸入ギフト商品》",
+      "url": "https://www.gakufu.co.jp/products/sn8018",
+      "published_at": "2026-12-22T15:16:34+09:00",
+      "first_seen": "2026-12-23T01:55:23.012341+00:00",
+      "method": "feed"
+    },
     {
       "key": "3624743ca19a59203bc30ebb109f46bd728ee458",
       "publisher": "ベル・ミュージック・プレス",
@@ -9731,276 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:54.419052+00:00",
       "method": "listing"
-    },
-    {
-      "key": "1827120684798edf465c346ce36f40924f20d9d3",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "マーラー:交響曲 第9番 太田弦&九響",
-      "url": "https://octavia-shop.com/shopdetail/000000001834/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "bfad73f61f646170bd6c0199202fcf0717fa37ff",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ショスタコーヴィチ:交響曲第10番 小泉和裕&名古屋フィル",
-      "url": "https://octavia-shop.com/shopdetail/000000001833/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "8ab46f0622ab25a31e653170da20a38000912e7f",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "大久保 瑠名 IN CONCERT Recorded at Takasaki City Theatre 2025【通常盤】",
-      "url": "https://octavia-shop.com/shopdetail/000000001836/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0a8438c50c5cbddddc94bac225b61d7e88f7114f",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "若尾 圭良 IN CONCERT Recorded at Takasaki City Theatre 2026",
-      "url": "https://octavia-shop.com/shopdetail/000000001837/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c98ec9b2aa9d1e46b210b9ca613c5141b1756a2b",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "Chopin−Scriabin−Liszt 小井土文哉",
-      "url": "https://octavia-shop.com/shopdetail/000000001838/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "6fb69804ca94ab32f2c1f911c37d3a6fe60304ff",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "芥川也寸志:交響曲第1番、ショスタコーヴィチ:交響曲第5番",
-      "url": "https://octavia-shop.com/shopdetail/000000001839/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "2160b523440e35236f2ac6f47410564a10cc4b3e",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "「赤い鳥」に寄せて 〜大切に歌い継いでいきたい童謡集〜",
-      "url": "https://octavia-shop.com/shopdetail/000000001841/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0e6901a00d232c723779d28744f0e923514afd29",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "R.シュトラウス:交響詩「英雄の生涯」 川瀬賢太郎&名古屋フィル",
-      "url": "https://octavia-shop.com/shopdetail/000000001843/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "daa78ae2475138947df589852aab20c7fc5f4bef",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "若尾圭良 IN CONCERT Recorded at Takasaki City Theatre 2026【通常盤】",
-      "url": "https://octavia-shop.com/shopdetail/000000001844/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "109119ccbbd78ca68602672d952b5c7c35f46ec2",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "シューベルト:ヴァイオリン・ソナタ D574、ベートーヴェン:ヴァイオリン・ソナタ 第9番「クロイツェル」",
-      "url": "https://octavia-shop.com/shopdetail/000000001845/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "d61f58c03de7558a89843c3fb8e44b6eac1ed321",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ハイドン",
-      "url": "https://octavia-shop.com/shopdetail/000000001733/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "3c66b5a45df3101bc453c71295de25c0cf71e503",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ブルックナー:交響曲第4番「ロマンティック」",
-      "url": "https://octavia-shop.com/shopdetail/000000001746/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e945cd26c744c76e62bc2b074794ed6a8bf83c91",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "シューベルト:交響曲第7番「未完成」&第8番「ザ・グレイト」",
-      "url": "https://octavia-shop.com/shopdetail/000000001821/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b14cc63af8c61eaa5705010e13b6eba334c26545",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ブルックナー:交響曲第9番",
-      "url": "https://octavia-shop.com/shopdetail/000000001829/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b49e85bcff8741c1620f05d0ee782b6471299536",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ベートーヴェン:交響曲第9番「合唱」",
-      "url": "https://octavia-shop.com/shopdetail/000000001830/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "923a18327cbcc02ac4e405ad631516c88b5f0a2e",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "チャイコフスキー:交響曲第4番",
-      "url": "https://octavia-shop.com/shopdetail/000000001831/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "8ca473260f547af1bcfdbfd266d32fcaefc15e02",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "シューベルト:交響曲第1番、第4番「悲劇的」",
-      "url": "https://octavia-shop.com/shopdetail/000000001840/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "63bf5472ed1b93799ea0cf6641c863cf5db3564c",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ショスタコーヴィチ:交響曲第12番",
-      "url": "https://octavia-shop.com/shopdetail/000000001842/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "5d22af3c5e0923336df7fbf0313b81ca65c350ce",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "シューベルト:交響曲 第7番「未完成」&第8番「ザ・グレイト」",
-      "url": "https://octavia-shop.com/shopdetail/000000001846/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e1947a85729650db842a7ec665fb95cb421b02c7",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "マーラー:交響曲第9番",
-      "url": "https://octavia-shop.com/shopdetail/000000001847/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "6318d7dcaf543f42c066def3dc9e13764abf79d1",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "ユーフォニアム座奏用クッション「ユーフォニアム・ピロー」 “Euphonium Pillow” Auxiliary tools to help your posture while playing",
-      "url": "https://asks.shop/shopdetail/000000001545/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "d01411d2507a053ed3fff0d62eb0f783e06f90d5",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Pf】『悲しみの果て/エレファントカシマシ』ピアノソロ",
-      "url": "https://asks.shop/shopdetail/000000001651/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1d692c2977358d86017bcf001df6d98ac632299a",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "ユーフォニアムソフトケースカバー「くるんじゃお -KurunJao-」",
-      "url": "https://asks.shop/shopdetail/000000002019/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c7772b38cea6ba9bede8c0fb5a75511465a1b930",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "BRASS DESIGN 社製 プラクティスミュート 『Qoo mute』",
-      "url": "https://asks.shop/shopdetail/000000002778/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "74e2fc9b50498ea1f844bbcb65cd39cd38d54a8d",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【超カラフルな譜面台!】「コスモM・Sテクノオリジナル」 折りたたみ譜面台 Colors レインボー F30FC (頑丈タイプ・バッグ付き) 重量:700g 使用時:70cm-132cm/収納時:41.5cm アルミ製 吹き付けカラー塗装",
-      "url": "https://asks.shop/shopdetail/000000002758/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "29de9be59c72c67438b1cffe0fa16111f05f9faa",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【超軽量で頑丈な譜面台!】「コスモM・Sテクノオリジナル」 アルミ製折りたたみ譜面台 【強化タイプ】(専用肩掛けバッグ付き)F33A 重量:710g 使用時:70cm-132cm/収納時:42.0cm アルミ製吹き付け黒塗装(マット)",
-      "url": "https://asks.shop/shopdetail/000000002757/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "ad792f8d09aa464209aaf0b86dfa8fab3761eb87",
-      "publisher": "ASKS Winds",
-      "publisher_id": "asks-winds",
-      "title": "【Tb4】『たなばたーThe Seventh Night of Julyー』トロンボーン四重奏",
-      "url": "https://asks.shop/shopdetail/000000000468/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:53.202524+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-22T02:59:01.052755+00:00",
+      "last_ok": "2026-12-23T01:55:56.644472+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-22T02:58:50.471502+00:00",
+      "last_ok": "2026-12-23T01:55:46.121179+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:28.854691+00:00",
+      "last_ok": "2026-12-23T01:55:25.241914+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:29.914063+00:00",
+      "last_ok": "2026-12-23T01:55:26.166011+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 6,
+      "consecutive_empty": 7,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:59:17.524718+00:00",
+      "last_ok": "2026-12-23T01:56:17.813639+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-22T02:58:26.457961+00:00",
+      "last_ok": "2026-12-23T01:55:23.015724+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-22T02:58:42.037004+00:00",
+      "last_ok": "2026-12-23T01:55:39.960616+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:34.177683+00:00",
+      "last_ok": "2026-12-23T01:55:30.960204+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-22T02:58:25.426840+00:00",
+      "last_ok": "2026-12-23T01:55:22.288349+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-22T02:58:46.708535+00:00",
+      "last_ok": "2026-12-23T01:55:41.993251+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 19,
-      "last_ok": "2026-12-22T02:58:52.674647+00:00",
+      "last_ok": "2026-12-23T01:55:48.535072+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-22T02:58:49.108216+00:00",
+      "last_ok": "2026-12-23T01:55:44.344690+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 78,
+      "consecutive_empty": 79,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:59:20.213240+00:00",
+      "last_ok": "2026-12-23T01:56:20.106034+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 10,
-      "last_ok": "2026-12-22T02:59:02.344458+00:00",
+      "last_ok": "2026-12-23T01:55:57.575434+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-22T02:58:55.761638+00:00",
+      "last_ok": "2026-12-23T01:55:51.669420+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-22T02:59:10.352709+00:00",
+      "last_ok": "2026-12-23T01:56:10.174742+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-22T02:58:35.348231+00:00",
+      "last_ok": "2026-12-23T01:55:31.943810+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 79,
+      "consecutive_empty": 80,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:59:09.796949+00:00",
+      "last_ok": "2026-12-23T01:56:09.782007+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 78,
+      "consecutive_empty": 79,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:58:37.804115+00:00",
+      "last_ok": "2026-12-23T01:55:35.308890+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-22T02:59:16.306922+00:00",
+      "last_ok": "2026-12-23T01:56:16.055993+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 78,
+      "consecutive_empty": 79,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:59:13.953336+00:00",
+      "last_ok": "2026-12-23T01:56:14.195428+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-22T02:59:08.845433+00:00",
+      "last_ok": "2026-12-23T01:56:08.934771+00:00",
       "note": ""
     },
     {
@@ -10234,8 +10234,8 @@
       "publisher": "ベル・ミュージック・プレス",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 49,
-      "last_ok": "2026-12-22T02:59:08.194094+00:00",
+      "last_item_count": 50,
+      "last_ok": "2026-12-23T01:56:08.023232+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:31.001994+00:00",
+      "last_ok": "2026-12-23T01:55:27.304332+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:32.099185+00:00",
+      "last_ok": "2026-12-23T01:55:28.246334+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-22T02:58:27.522844+00:00",
+      "last_ok": "2026-12-23T01:55:23.943072+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 23,
-      "last_ok": "2026-12-22T02:58:57.350931+00:00",
+      "last_ok": "2026-12-23T01:55:53.485906+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 78,
+      "consecutive_empty": 79,
       "last_item_count": 0,
-      "last_ok": "2026-12-22T02:58:59.787724+00:00",
+      "last_ok": "2026-12-23T01:55:55.569225+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-22T02:58:39.768014+00:00",
+      "last_ok": "2026-12-23T01:55:37.107331+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-22T02:58:53.987195+00:00",
+      "last_ok": "2026-12-23T01:55:49.840162+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-22T02:59:20.214315+00:00",
+    "finished_at": "2026-12-23T01:56:20.107783+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 28
+    "new_count": 27
   }
 }
