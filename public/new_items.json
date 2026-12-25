@@ -1,7 +1,267 @@
 {
-  "generated_at": "2026-12-24T02:10:47.995831+00:00",
-  "total": 1431,
+  "generated_at": "2026-12-25T02:04:22.411715+00:00",
+  "total": 1457,
   "items": [
+    {
+      "key": "18083efbb7bedd51c1932b23b2280ccb849c4459",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "「平成プレイバックセレクション 卒業ソングヒッツ」ピアノソロ",
+      "url": "https://www.editionkawai.jp/item/detail/90024/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "701acfc8d0081447d7c2ca7a281ada8efc7eab98",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "シュット:「思い出のワルツ」ピアノ連弾のための",
+      "url": "https://www.editionkawai.jp/item/detail/90742/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "aaa26c4355f8636f01e5e4cec321bb7e213fc52f",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "源田俊一郎:「〔新版〕想い出がいっぱい」コーラスをはじめた人のための二部合唱曲集4",
+      "url": "https://www.editionkawai.jp/item/detail/94658/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "21b5ae24202744d317df3c6b5187a943a8a2de18",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "根岸宏輔:「世界に一つだけの花」合唱ピース",
+      "url": "https://www.editionkawai.jp/item/detail/94685/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "13119e44223d28416422c0a7215597033e911e56",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "アベタカヒロ:「AMBITIOUS JAPAN!」混声合唱ピース",
+      "url": "https://www.editionkawai.jp/item/detail/94686/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "22935733c1d7099b7298a04f00e9f7f4efc40e72",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "名田綾子:「Happiness」女声合唱ピース",
+      "url": "https://www.editionkawai.jp/item/detail/94687/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "318c1c83651d1f45f571ac67712ea34c86ed7982",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "今釡 亮:「世界の名曲を合唱で」混声3部合唱曲集(企画出版)",
+      "url": "https://www.editionkawai.jp/item/detail/95114/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "5a7e19d2f80057367f3ac9fd291e15ecd5db7cc7",
+      "publisher": "カワイ出版",
+      "publisher_id": "kawai",
+      "title": "瀧野尚子:「いつも何度でも」同声二部合唱(企画出版)",
+      "url": "https://www.editionkawai.jp/item/detail/95116/",
+      "published_at": "",
+      "first_seen": "2026-12-25T02:03:55.441166+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "a9cca870cb6ccb83f2cc144b954eb94c9fd8fcb3",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) アルバム・ピース / 作曲:ドミートリイ・ショスタコーヴィチ (ヴァイオリン&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418127",
+      "published_at": "2026-12-24T15:08:11+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "732fd75dfa4b13a61366a66bef1e1aebf2f0a456",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) チェロ・ソナタ ニ短調 Op. 40 / 作曲:ドミートリイ・ショスタコーヴィチ (チェロ&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418128",
+      "published_at": "2026-12-24T15:08:12+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "78041f152075678ac0416327553e8da802f43e34",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 小組曲 / 作曲:アレクサンドル・ボロディン 校訂:ワルター・ニーマン (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418129",
+      "published_at": "2026-12-24T15:08:12+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "27b4dcf8bdb4510df7261849146ce0ebe438a1b4",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 中央アジアの草原にて / 作曲:ボロディン (オーケストラ/管弦楽)(大判スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195418130",
+      "published_at": "2026-12-24T15:08:13+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "1374d2a787dc990724f1aec1e14f8a4993a809ec",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 古風なメヌエット / 作曲:モーリス・ラヴェル (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418132",
+      "published_at": "2026-12-24T15:08:13+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "aeb2384221b361684275dfb464526043e7f16f97",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 水の戯れ / 作曲:モーリス・ラヴェル (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418133",
+      "published_at": "2026-12-24T15:08:13+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f7d328bea6feee333de297bc285ab8a3ce2f9e14",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) マ・メール・ロワ / 作曲:モーリス・ラヴェル (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418134",
+      "published_at": "2026-12-24T15:08:14+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "f710038b43d4f40412326ec4c4e5fc20ef70b50d",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 道化師の朝の歌 / 作曲:モーリス・ラヴェル (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418135",
+      "published_at": "2026-12-24T15:08:14+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "ae001b578dc11082e6318c365c9e6ed32c824ba1",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 死の舞踏 / 作曲:カミーユ・サン=サーンス 編曲:フランツ・リスト (ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418136",
+      "published_at": "2026-12-24T15:08:14+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "b99b1ed04b53fbc6689610e2d25be427210d24a2",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 死の舞踏 / 作曲:カミーユ・サン=サーンス (ヴァイオリン&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418137",
+      "published_at": "2026-12-24T15:08:15+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "862d14447c27d8ea6bc11ea2638e0030624e2488",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) バレエ組曲「ライモンダ」 / 作曲:グラズノフ (オーケストラ/管弦楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195418138",
+      "published_at": "2026-12-24T15:08:15+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "059d1952c87d0c8687d8302ae05893286d883ae5",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) バレエ組曲「ライモンダ」 / 作曲:グラズノフ (オーケストラ/管弦楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195418139",
+      "published_at": "2026-12-24T15:08:16+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "9de0f9c4b0a53c558562822d13b6598526e07c7a",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 木琴小協奏曲 / 作曲:黛敏郎 (シロフォン&ピアノ)",
+      "url": "https://goldenheartspublications.com/?pid=195418140",
+      "published_at": "2026-12-24T15:08:16+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "61a7e8bb3efb9c57962f91c99c0ec0e92203bd7e",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 無伴奏チェロのための「BUNRAKU」 / 作曲:黛敏郎 (チェロ独奏)",
+      "url": "https://goldenheartspublications.com/?pid=195418141",
+      "published_at": "2026-12-24T15:08:16+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "8f64b843bcfa9d6a2c090849a2ed79a1f0ba9de2",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ハープのための「ROKUDAN」 / 作曲:黛敏郎 (ハープ独奏)",
+      "url": "https://goldenheartspublications.com/?pid=195418142",
+      "published_at": "2026-12-24T15:08:17+09:00",
+      "first_seen": "2026-12-25T02:03:33.070014+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4c0cdb3ea7a558ceab42cd525b4322a1b6deafe9",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "Tiger〔Grade 3〕",
+      "url": "https://winds-score.com/products/wsj-00185",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "first_seen": "2026-12-25T02:03:30.185957+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "18b4b740b8ff50444aac3cfe94485c103e0d3bdd",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "ピタゴラスイッチ オープニングテーマ〔1分アンサンブル〕(クラリネット4重奏)",
+      "url": "https://winds-score.com/products/wsew-00110",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "first_seen": "2026-12-25T02:03:30.185957+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "cc7019195f45f733fe96247ded74500057f5019d",
+      "publisher": "Winds Score (ウィンズスコア)",
+      "publisher_id": "winds-score",
+      "title": "ピタゴラスイッチ オープニングテーマ〔1分アンサンブル〕(サックス4重奏)",
+      "url": "https://winds-score.com/products/wsew-00109",
+      "published_at": "2026-12-25T00:00:00+09:00",
+      "first_seen": "2026-12-25T02:03:30.185957+00:00",
+      "method": "feed"
+    },
     {
       "key": "a71a95a6ba48b07f5374a4330ce892ce2a057ca6",
       "publisher": "ゼーレ弦楽器工房",
@@ -9741,266 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:59.973178+00:00",
       "method": "listing"
-    },
-    {
-      "key": "18388bf0cb43398fb2fa08734addf02ba677f601",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Japanese Sounds in Big Band Vol. 4",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=073661",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "ed714e114b975ac3105f9013c60ba25fbc6ef068",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Play Disney! 2",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=075089",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "2ea9201b55aa3e185b61a59d98048fe8ec633c32",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Japanese Sounds in Big Band Vol. 5",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=076445",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "a5dcd8bc5c4eb99c66f27dccd8c89b8473ae9b44",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Japanese Sounds in Big Band Vol. 6¡¡¡ÁÆüËÜ¤Î»Íμ ̈¡¦1⁄2©ÅßÊÔ¡Á",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=077554",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e4549e37fb5df4338c66db3d3117cdc2b88be5c1",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Japanese Sounds in Big Band Vol. 7¡¡¡ÁÆüËÜ¤Î»Íμ ̈¡¦1⁄2Õ2ÆÊÔ¡Á",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=078051",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "179644296673812c73466640c20d25d98abc30b1",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Japanese Sounds in Big Band Vol. 6 & 7 ¡ÁÆüËÜ¤Î»Íμ ̈¡¦2ËçÁÈ¡Á¡Ê2ËçÁÈ¡Ë",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=078660",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "f9241f69270f19ef0723de2141cbe6037f20ebee",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "交響組曲「ドラゴンクエスト�検彳海�れし者たち",
-      "url": "https://octavia-shop.com/shopdetail/000000001748",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "846a59985b31dac57d5669d4fb9867a6dcb0f9ce",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "久末航 ピアノ・リサイタル 2025 at サントリーホール",
-      "url": "https://octavia-shop.com/shopdetail/000000001826",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "4ef653ff9f5149366d253a05989447e1818d65ce",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "若尾 圭良 IN CONCERT Recorded at Takasaki City Theatre 2026",
-      "url": "https://octavia-shop.com/shopdetail/000000001837",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "6ab86bed29e7777d3a57853ed656345be80ced68",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "R.シュトラウス:交響詩「英雄の生涯」 川瀬賢太郎&名古屋フィル",
-      "url": "https://octavia-shop.com/shopdetail/000000001843",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1f0d6162a8593a0146940cb8f39b2f3d7b07030a",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ショスタコーヴィチ:交響曲 第12番「1917年」、ジャズ組曲 第1番",
-      "url": "https://octavia-shop.com/shopdetail/000000001842",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "f17087ae6d7b7d1eb66ebeab6b7ee9d691cd8460",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ドラゴンクエスト�掘.沺璽船鵐哀瓮疋譟�2",
-      "url": "https://octavia-shop.com/shopdetail/000000001656/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1ab5e8fba55f8e7fd5cf7f452d13b0be7b9b1ae1",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "リコーダー四重奏とピアノによる「ロトのテーマ」",
-      "url": "https://octavia-shop.com/shopdetail/000000001795/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "f47f5e09eddc14638fc00f141c4ad4c23c9ee026",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "[楽譜]トロンボーン六重奏による 「ドラゴンクエスト V」天空の花嫁",
-      "url": "https://octavia-shop.com/shopdetail/000000001793/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "263fd0bbf1ce84115af219a5f528282c855334e2",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "[楽譜]トロンボーン六重奏による 「ドラゴンクエスト IV」導かれし者たち",
-      "url": "https://octavia-shop.com/shopdetail/000000001794/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "d42a1d8a49f311ad14505bf7a8e02731b61ac8c4",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "交響組曲「ドラゴンクエストXI」過ぎ去りし時を求めて",
-      "url": "https://octavia-shop.com/shopdetail/000000001576/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "0e3105696cb047dc5285215ae57500da066ce221",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "交響組曲「ドラゴンクエスト�検彳海�れし者たち",
-      "url": "https://octavia-shop.com/shopdetail/000000001748/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "80834f3914f26135d4012fd0ddd6236eaea7cdb3",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "交響組曲「ドラゴンクエスト�掘廚修靴禿狙發悄�",
-      "url": "https://octavia-shop.com/shopdetail/000000001634/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "fd869a0b40ce67a3004e7a0b1b8b496831a4f729",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "交響組曲「ドラゴンクエストII」悪霊の神々",
-      "url": "https://octavia-shop.com/shopdetail/000000001814/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e7dbe20d039a0a64a12e0abb61575148e40a9ae0",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ブラームス:交響曲全集《特別装丁BOX》 久石譲&FOC",
-      "url": "https://octavia-shop.com/shopdetail/000000001682/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "8079244c5c410f18c22146b090be542d781f3e53",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ベートーヴェン:交響曲全集 《プラスチック マルチケース仕様》 久石譲&FOC",
-      "url": "https://octavia-shop.com/shopdetail/000000001625/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "886d1a2070bc842e386cac0344e31700a8e964a7",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "ショスタコーヴィチ交響曲全集 at 日比谷公会堂",
-      "url": "https://octavia-shop.com/shopdetail/000000001607/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b1f7a7321a3a8662b0712a9b2cf8e748384f1ffc",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "J.S.バッハ:無伴奏ヴァイオリン・ソナタ&パルティータ(全曲) 岩谷祐之",
-      "url": "https://octavia-shop.com/shopdetail/000000001809/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "5ecb61b452628af93bff1b221447405779cbe114",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "シューベルト:ヴァイオリンとピアノのための幻想曲、ブラームス:ヴァイオリン・ソナタ 第3番 他",
-      "url": "https://octavia-shop.com/shopdetail/000000001820/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "65d2b4be73fbec8acd167a895c80d8f91733a2af",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "アルペジョーネ・ソナタ 田原綾子&實川風",
-      "url": "https://octavia-shop.com/shopdetail/000000001819/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c0576a5065086664b7107b7c08aadccaaeadd98f",
-      "publisher": "オクタヴィア・レコード",
-      "publisher_id": "octavia",
-      "title": "Herzlich シューベルト:ピアノ・ソナタ 第21番、他",
-      "url": "https://octavia-shop.com/shopdetail/000000001825/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:54.419052+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-24T02:10:19.007054+00:00",
+      "last_ok": "2026-12-25T02:03:59.444328+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-24T02:10:04.317182+00:00",
+      "last_ok": "2026-12-25T02:03:50.958528+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:44.780651+00:00",
+      "last_ok": "2026-12-25T02:03:32.305141+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:45.627800+00:00",
+      "last_ok": "2026-12-25T02:03:33.073032+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 8,
+      "consecutive_empty": 9,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:10:46.151740+00:00",
+      "last_ok": "2026-12-25T02:04:20.089212+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-24T02:09:42.891592+00:00",
+      "last_ok": "2026-12-25T02:03:30.667603+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-24T02:09:58.233753+00:00",
+      "last_ok": "2026-12-25T02:03:46.066408+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:49.440009+00:00",
+      "last_ok": "2026-12-25T02:03:36.757549+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-24T02:09:42.147572+00:00",
+      "last_ok": "2026-12-25T02:03:30.193759+00:00",
       "note": ""
     },
     {
@@ -10100,7 +10100,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-24T02:10:01.032130+00:00",
+      "last_ok": "2026-12-25T02:03:47.802891+00:00",
       "note": ""
     },
     {
@@ -10109,7 +10109,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 19,
-      "last_ok": "2026-12-24T02:10:07.643522+00:00",
+      "last_ok": "2026-12-25T02:03:52.804715+00:00",
       "note": ""
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-24T02:10:03.080446+00:00",
+      "last_ok": "2026-12-25T02:03:49.563994+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 80,
+      "consecutive_empty": 81,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:10:47.989436+00:00",
+      "last_ok": "2026-12-25T02:04:22.403851+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 10,
-      "last_ok": "2026-12-24T02:10:19.744472+00:00",
+      "last_ok": "2026-12-25T02:04:00.213877+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-24T02:10:11.869862+00:00",
+      "last_ok": "2026-12-25T02:03:55.466238+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-24T02:10:38.594395+00:00",
+      "last_ok": "2026-12-25T02:04:14.218830+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-24T02:09:50.342602+00:00",
+      "last_ok": "2026-12-25T02:03:37.610280+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 81,
+      "consecutive_empty": 82,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:10:38.169847+00:00",
+      "last_ok": "2026-12-25T02:04:13.784049+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 80,
+      "consecutive_empty": 81,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:09:53.368919+00:00",
+      "last_ok": "2026-12-25T02:03:42.197135+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-24T02:10:44.645912+00:00",
+      "last_ok": "2026-12-25T02:04:19.007551+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 80,
+      "consecutive_empty": 81,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:10:42.705094+00:00",
+      "last_ok": "2026-12-25T02:04:17.369247+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-24T02:10:37.399706+00:00",
+      "last_ok": "2026-12-25T02:04:12.963367+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-24T02:10:36.469647+00:00",
+      "last_ok": "2026-12-25T02:04:12.048608+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:46.404786+00:00",
+      "last_ok": "2026-12-25T02:03:33.876210+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:47.224100+00:00",
+      "last_ok": "2026-12-25T02:03:34.643600+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-24T02:09:44.010292+00:00",
+      "last_ok": "2026-12-25T02:03:31.423056+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 23,
-      "last_ok": "2026-12-24T02:10:16.182572+00:00",
+      "last_ok": "2026-12-25T02:03:56.959680+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 80,
+      "consecutive_empty": 81,
       "last_item_count": 0,
-      "last_ok": "2026-12-24T02:10:17.829529+00:00",
+      "last_ok": "2026-12-25T02:03:58.477438+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-24T02:09:54.973515+00:00",
+      "last_ok": "2026-12-25T02:03:44.122177+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-24T02:10:08.553739+00:00",
+      "last_ok": "2026-12-25T02:03:53.838197+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-24T02:10:47.990413+00:00",
+    "finished_at": "2026-12-25T02:04:22.405752+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 6
+    "new_count": 26
   }
 }
