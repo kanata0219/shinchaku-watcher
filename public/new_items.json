@@ -1,7 +1,107 @@
 {
-  "generated_at": "2026-12-29T04:07:02.612570+00:00",
-  "total": 1482,
+  "generated_at": "2026-12-30T02:23:10.930413+00:00",
+  "total": 1492,
   "items": [
+    {
+      "key": "e573cc947474b6be1819ea04a9587dbecd7cc656",
+      "publisher": "ASKS Winds",
+      "publisher_id": "asks-winds",
+      "title": "【吹中】『ダム・バスターズ』吹奏楽中編成譜/\"The Dam Busters\" for Wind Ensemble",
+      "url": "https://asks.shop/shopdetail/000000003389/",
+      "published_at": "",
+      "first_seen": "2026-12-30T02:22:43.066488+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "d901fa2bd38f299080254bb4fdf3704eb09d1fc8",
+      "publisher": "ASKS Winds",
+      "publisher_id": "asks-winds",
+      "title": "【吹中】『オー・ホーリー・ナイト』吹奏楽中編成譜/\"Cantique de Noel (O Holy Night)\" for Wind Ensemble",
+      "url": "https://asks.shop/shopdetail/000000003388/",
+      "published_at": "",
+      "first_seen": "2026-12-30T02:22:43.066488+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "8b0da2a14bbbf0bbf5867abc48f50f57345c0898",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 7色のペンデュラム/Seven Colors Pendulm/作曲:林大地",
+      "url": "https://maestro-muse.com/?pid=194490009",
+      "published_at": "2026-11-17T14:46:41+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "c8fba0c6985e3f759470a7b2f03f103c58d197a8",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 「抒情歌」素描/A Sketch for \"Lyric poem\"/作曲:石原勇太郎",
+      "url": "https://maestro-muse.com/?pid=195032497",
+      "published_at": "2026-12-02T16:34:04+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "cdd4f89442aed8c89276175a96ec8e1fcb07c838",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 管楽合奏のための「白鳳狂詩曲」2027年版/HAKUHO Rhapsody /作曲:藤掛廣幸 編曲:田丸和弥",
+      "url": "https://maestro-muse.com/?pid=195033665",
+      "published_at": "2026-12-02T17:44:17+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "b2c0edee3891491e672341e33f3389985e332310",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 スサノオ/Susanoo in the Tempest Realm/作曲:小泉香",
+      "url": "https://maestro-muse.com/?pid=195048362",
+      "published_at": "2026-12-03T14:15:55+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "94b8743f5ed4b4d946a4e0dc84955e2c2615ee86",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 炎(ほむら)の幻影/Fantom of The Flame/作曲:宇田川不二夫",
+      "url": "https://maestro-muse.com/?pid=195048368",
+      "published_at": "2026-12-03T14:16:48+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "1aee34d2bad34ab738229a6f0caacd51559d6897",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 ソニック・ブレイズ/Sonic Blaze/作曲:薮田翔一",
+      "url": "https://maestro-muse.com/?pid=195048378",
+      "published_at": "2026-12-03T14:17:44+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "4685ec85b3fb868db82a36de476668ef8ff52f72",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成]レンタル譜 かぶく/KABUKU Deep Flare/作曲:東枝達郎",
+      "url": "https://maestro-muse.com/?pid=195048389",
+      "published_at": "2026-12-03T14:19:02+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "832dfc24f118ac6c201c60dc1f5f34d8ec31b468",
+      "publisher": "マエストロ (Maestro)",
+      "publisher_id": "maestro",
+      "title": "《2027年1月5日発売開始》《S-windシリーズ2027》[吹奏楽小編成(大編成可)]レンタル譜 コルキス王国の「眠らないドラゴン」/The Sleepless Dragon /作曲:片岡寛晶",
+      "url": "https://maestro-muse.com/?pid=195048411",
+      "published_at": "2026-12-03T14:20:35+09:00",
+      "first_seen": "2026-12-30T02:22:21.091714+00:00",
+      "method": "feed"
+    },
     {
       "key": "47a018d1f90d9be82f99e7318b2333ffd71fe14c",
       "publisher": "ゼーレ弦楽器工房",
@@ -9901,106 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:20:59.973178+00:00",
       "method": "listing"
-    },
-    {
-      "key": "97f77363aa5d5f4ebe0859f05a7b323daa05fc61",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Tea for Two",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086942",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e1fe22cfe583d84c3d558ee442249c156a147cf5",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Marguarite",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086919",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "ea9d1afdadcf85792e19b8869d884e7f2fdbd33c",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Freckle Face",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086913",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "1e96a98c61ac08a1b7dff482cfc39e75d6de9264",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Beyond the Sea",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086910",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "8ef64661f7f690b5271637ba0d0270e705e28c34",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Around the World in 80 Days",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086918",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "81ac45f25713c67db7b94a39dedd370b84565d8c",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "»þ¤Ë¤ÏÀÎ¤ÎÏÃ¤ò: 1st¥¢¥ë¥È¡¦¥μ¥Ã¥ ̄¥1¥Õ¥£¡1⁄4¥Á¥ã¡1⁄4",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=089133",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "4ac7eadbbc22dba19661ac10042cc0cd64f8d2a6",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "· ̄¤ò¤Î¤»¤Æ",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=089131",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e220b2e095c1b3a540c796d7efa3193c8ea9b087",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "¥é¥ô¡¦¥¤¥o¡¦¥a¡1⁄4¥ô¥¡¡1⁄4",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=088361",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "e24481ebe4a48b47cdcd74eee226ce764405a775",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "¥À¥ó¥·¥ó¥°¡¦¥Ò¡1⁄4¥í¡1⁄4 (Eat You Up)",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=088360",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "7159d48d4381363e80ac35fbdbb96914a5b76f8c",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "¤ä¤μ¤·¤μ¤ËÊñ¤Þ¤ì¤¿¤Ê¤é: 2nd¥Õ¥ê¥å¡1⁄4¥2¥ë¥Û¥ë¥ó¥Õ¥£¡1⁄4¥Á¥ã¡1⁄4",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=089130",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-29T04:06:30.792330+00:00",
+      "last_ok": "2026-12-30T02:22:43.069197+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-29T04:06:20.117559+00:00",
+      "last_ok": "2026-12-30T02:22:35.152329+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:05:56.721392+00:00",
+      "last_ok": "2026-12-30T02:22:19.635517+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:05:57.736924+00:00",
+      "last_ok": "2026-12-30T02:22:20.311787+00:00",
       "note": ""
     },
     {
@@ -10053,9 +10053,9 @@
       "publisher_id": "naito",
       "publisher": "Naito Music",
       "last_error": null,
-      "consecutive_empty": 13,
+      "consecutive_empty": 14,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:59.238786+00:00",
+      "last_ok": "2026-12-30T02:23:08.854127+00:00",
       "note": "変化なし"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-29T04:05:54.174700+00:00",
+      "last_ok": "2026-12-30T02:22:18.146234+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-29T04:06:13.336999+00:00",
+      "last_ok": "2026-12-30T02:22:30.599066+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:06:02.460702+00:00",
+      "last_ok": "2026-12-30T02:22:23.668566+00:00",
       "note": ""
     },
     {
@@ -10091,7 +10091,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-29T04:05:52.550729+00:00",
+      "last_ok": "2026-12-30T02:22:17.429823+00:00",
       "note": ""
     },
     {
@@ -10100,16 +10100,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-29T04:06:15.868004+00:00",
+      "last_ok": "2026-12-30T02:22:32.390278+00:00",
       "note": ""
     },
     {
       "publisher_id": "foster",
       "publisher": "foster music (フォスターミュージック)",
       "last_error": null,
-      "consecutive_empty": 4,
+      "consecutive_empty": 5,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:20.841143+00:00",
+      "last_ok": "2026-12-30T02:22:35.730213+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-29T04:06:18.870613+00:00",
+      "last_ok": "2026-12-30T02:22:34.138790+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 85,
+      "consecutive_empty": 86,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:07:02.606080+00:00",
+      "last_ok": "2026-12-30T02:23:10.925348+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 10,
-      "last_ok": "2026-12-29T04:06:31.849523+00:00",
+      "last_ok": "2026-12-30T02:22:43.717110+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-29T04:06:24.983492+00:00",
+      "last_ok": "2026-12-30T02:22:38.540660+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-29T04:06:50.700195+00:00",
+      "last_ok": "2026-12-30T02:23:03.202135+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-29T04:06:03.810142+00:00",
+      "last_ok": "2026-12-30T02:22:24.446889+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 86,
+      "consecutive_empty": 87,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:50.268412+00:00",
+      "last_ok": "2026-12-30T02:23:02.891592+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 85,
+      "consecutive_empty": 86,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:07.202157+00:00",
+      "last_ok": "2026-12-30T02:22:26.247773+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-29T04:06:57.544112+00:00",
+      "last_ok": "2026-12-30T02:23:07.907014+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 85,
+      "consecutive_empty": 86,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:55.139900+00:00",
+      "last_ok": "2026-12-30T02:23:06.610771+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-29T04:06:49.030228+00:00",
+      "last_ok": "2026-12-30T02:23:01.942140+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-29T04:06:48.347273+00:00",
+      "last_ok": "2026-12-30T02:23:01.117159+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:05:59.301904+00:00",
+      "last_ok": "2026-12-30T02:22:21.093953+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:06:00.489555+00:00",
+      "last_ok": "2026-12-30T02:22:21.883072+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-29T04:05:55.545790+00:00",
+      "last_ok": "2026-12-30T02:22:18.920282+00:00",
       "note": ""
     },
     {
@@ -10271,16 +10271,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 23,
-      "last_ok": "2026-12-29T04:06:27.023852+00:00",
+      "last_ok": "2026-12-30T02:22:40.660221+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 85,
+      "consecutive_empty": 86,
       "last_item_count": 0,
-      "last_ok": "2026-12-29T04:06:29.404637+00:00",
+      "last_ok": "2026-12-30T02:22:42.042807+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-29T04:06:09.446261+00:00",
+      "last_ok": "2026-12-30T02:22:28.098997+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-29T04:06:22.101995+00:00",
+      "last_ok": "2026-12-30T02:22:36.594584+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-29T04:07:02.607219+00:00",
+    "finished_at": "2026-12-30T02:23:10.926523+00:00",
     "sites_ok": 30,
     "sites_failed": 3,
-    "new_count": 1
+    "new_count": 10
   }
 }
