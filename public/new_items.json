@@ -1,7 +1,77 @@
 {
-  "generated_at": "2026-12-31T02:06:35.367027+00:00",
-  "total": 1494,
+  "generated_at": "2027-01-01T02:23:06.501770+00:00",
+  "total": 1501,
   "items": [
+    {
+      "key": "0cb396abbaf7a70a92ca3e9d980b5e89e49c537d",
+      "publisher": "ASKS Winds",
+      "publisher_id": "asks-winds",
+      "title": "【打8】『愛のバラード/犬神家の一族』シンセサイザー・パーカッションアンサンブル譜/ arr. Kunihiro Yoneyama 〈Love Ballad (from \"The Inugami Family\")/Yuji Ohno〉 Synthesizer & Percussion Ensemble",
+      "url": "https://asks.shop/shopdetail/000000003390/",
+      "published_at": "",
+      "first_seen": "2027-01-01T02:22:30.165234+00:00",
+      "method": "listing"
+    },
+    {
+      "key": "4daf71be498cc84b036fd962624b6e9456967568",
+      "publisher": "ゼーレ弦楽器工房",
+      "publisher_id": "seele",
+      "title": "フラットクロムスチール",
+      "url": "https://seele.ocnk.net/product/1216",
+      "published_at": "2026-12-31T18:06:31+09:00",
+      "first_seen": "2027-01-01T02:21:54.982162+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "fab266253d4285a2977bc5239a10bd6ab8ab7ec4",
+      "publisher": "ゼーレ弦楽器工房",
+      "publisher_id": "seele",
+      "title": "ヘリコア オーケストラ",
+      "url": "https://seele.ocnk.net/product/1626",
+      "published_at": "2026-12-31T18:06:31+09:00",
+      "first_seen": "2027-01-01T02:21:54.982162+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "ca138a364cc3610d7e09fac5437b49d3917c49c1",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 僕らのインベンション / 作曲:宮川彬良 (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195525977",
+      "published_at": "2026-12-31T19:28:18+09:00",
+      "first_seen": "2027-01-01T02:21:49.208234+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "b82a95562bfa1c274f272ffaa4e459e10616b806",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) 僕らのインベンション / 作曲:宮川彬良 (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195525978",
+      "published_at": "2026-12-31T19:28:20+09:00",
+      "first_seen": "2027-01-01T02:21:49.208234+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "a5563bb4df886e361a4c117240459dd529f97456",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ウォーサッシュの海岸にて / 作曲:フィリップ・スパーク (吹奏楽)(スコアのみ)",
+      "url": "https://goldenheartspublications.com/?pid=195525979",
+      "published_at": "2026-12-31T19:28:20+09:00",
+      "first_seen": "2027-01-01T02:21:49.208234+00:00",
+      "method": "feed"
+    },
+    {
+      "key": "93f69a464bac3edc249dfc8935e277692804528b",
+      "publisher": "Golden Hearts Publications",
+      "publisher_id": "golden-hearts",
+      "title": "(楽譜) ウォーサッシュの海岸にて / 作曲:フィリップ・スパーク (吹奏楽)(スコア+パート譜セット)",
+      "url": "https://goldenheartspublications.com/?pid=195525980",
+      "published_at": "2026-12-31T19:28:21+09:00",
+      "first_seen": "2027-01-01T02:21:49.208234+00:00",
+      "method": "feed"
+    },
     {
       "key": "5bd7838662cb52680c3182fb332f53cf45ef2b80",
       "publisher": "ゼーレ弦楽器工房",
@@ -9931,76 +10001,6 @@
       "published_at": "",
       "first_seen": "2026-10-06T16:21:01.010890+00:00",
       "method": "listing"
-    },
-    {
-      "key": "44b28bcb04fe02b069c1557cee0b75334b071858",
-      "publisher": "ネクサス音楽出版",
-      "publisher_id": "nexus",
-      "title": "クロマティック・プリズム(松尾善雄)",
-      "url": "https://www.nexuss.net/wind/original/nwo137/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:21:01.010890+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "b3ab5cc5645e247442f544a3ad5e2ea14c52ad26",
-      "publisher": "ネクサス音楽出版",
-      "publisher_id": "nexus",
-      "title": "おとのは -吹奏楽のための-(後藤元信)",
-      "url": "https://www.nexuss.net/wind/original/nwo141/",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:21:01.010890+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "87e84a7825aacf748814b27f7d4199cf7371fb51",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Jazz Standards for Two Trombones Vol.1",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=081897",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "f3f240a676d84d5d331cadba852b7dbc521934c6",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "Samba del Gringo",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086661",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "cc45803eebb302e00650e1f78ba53e442dee1591",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "The Jazz Police",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086662",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "c8b6c6f417f8fb9cf78a44ad58203a3fac81526c",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "A Game of Inches",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086663",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
-    },
-    {
-      "key": "2f9b74cd451cd7f31e7465541ccb19cc9b344935",
-      "publisher": "ベル・ミュージック・プレス",
-      "publisher_id": "bell-music",
-      "title": "3¤¤Î ̧«¤ ̈¤ë31",
-      "url": "https://www.musicstore.jp/shop/database/search.php?order_no=086941",
-      "published_at": "",
-      "first_seen": "2026-10-06T16:20:59.973178+00:00",
-      "method": "listing"
     }
   ],
   "health": [
@@ -10010,7 +10010,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 43,
-      "last_ok": "2026-12-31T02:06:02.392265+00:00",
+      "last_ok": "2027-01-01T02:22:30.167344+00:00",
       "note": ""
     },
     {
@@ -10019,7 +10019,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 24,
-      "last_ok": "2026-12-31T02:05:54.356444+00:00",
+      "last_ok": "2027-01-01T02:22:21.010494+00:00",
       "note": ""
     },
     {
@@ -10028,7 +10028,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:34.389746+00:00",
+      "last_ok": "2027-01-01T02:21:48.288528+00:00",
       "note": ""
     },
     {
@@ -10037,7 +10037,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:35.147872+00:00",
+      "last_ok": "2027-01-01T02:21:49.210079+00:00",
       "note": ""
     },
     {
@@ -10055,7 +10055,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 1,
-      "last_ok": "2026-12-31T02:06:32.760649+00:00",
+      "last_ok": "2027-01-01T02:23:03.133888+00:00",
       "note": "差分検知: 内容を要確認"
     },
     {
@@ -10064,7 +10064,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-31T02:05:32.032982+00:00",
+      "last_ok": "2027-01-01T02:21:46.000708+00:00",
       "note": ""
     },
     {
@@ -10073,7 +10073,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-31T02:05:48.084053+00:00",
+      "last_ok": "2027-01-01T02:22:02.736989+00:00",
       "note": ""
     },
     {
@@ -10082,7 +10082,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:39.645236+00:00",
+      "last_ok": "2027-01-01T02:21:53.669650+00:00",
       "note": ""
     },
     {
@@ -10091,15 +10091,15 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 25,
-      "last_ok": "2026-12-31T02:05:30.942587+00:00",
+      "last_ok": "2027-01-01T02:21:44.887593+00:00",
       "note": ""
     },
     {
       "publisher_id": "ymd",
       "publisher": "YMD MUSIC",
-      "last_error": null,
+      "last_error": "HTTPSConnectionPool(host='ymdmusic.jp', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
       "consecutive_empty": 0,
-      "last_item_count": 5,
+      "last_item_count": 0,
       "last_ok": "2026-12-31T02:05:50.068539+00:00",
       "note": ""
     },
@@ -10107,9 +10107,9 @@
       "publisher_id": "foster",
       "publisher": "foster music (フォスターミュージック)",
       "last_error": null,
-      "consecutive_empty": 6,
+      "consecutive_empty": 7,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:05:55.032370+00:00",
+      "last_ok": "2027-01-01T02:22:21.685712+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10118,7 +10118,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 20,
-      "last_ok": "2026-12-31T02:05:52.371516+00:00",
+      "last_ok": "2027-01-01T02:22:19.300119+00:00",
       "note": ""
     },
     {
@@ -10134,9 +10134,9 @@
       "publisher_id": "atelier-m",
       "publisher": "アトリエ・エム",
       "last_error": null,
-      "consecutive_empty": 87,
+      "consecutive_empty": 88,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:06:35.362259+00:00",
+      "last_ok": "2027-01-01T02:23:06.495112+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10145,7 +10145,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 10,
-      "last_ok": "2026-12-31T02:06:03.490090+00:00",
+      "last_ok": "2027-01-01T02:22:31.321736+00:00",
       "note": ""
     },
     {
@@ -10154,7 +10154,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-31T02:05:57.697743+00:00",
+      "last_ok": "2027-01-01T02:22:24.967357+00:00",
       "note": ""
     },
     {
@@ -10163,7 +10163,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-31T02:06:25.125961+00:00",
+      "last_ok": "2027-01-01T02:22:55.291796+00:00",
       "note": ""
     },
     {
@@ -10181,25 +10181,25 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-31T02:05:40.656995+00:00",
+      "last_ok": "2027-01-01T02:21:54.990036+00:00",
       "note": ""
     },
     {
       "publisher_id": "sonicarts",
       "publisher": "ソニックアーツ",
       "last_error": null,
-      "consecutive_empty": 88,
+      "consecutive_empty": 89,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:06:24.484141+00:00",
+      "last_ok": "2027-01-01T02:22:54.678863+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
       "publisher_id": "teeda",
       "publisher": "ティーダ出版",
       "last_error": null,
-      "consecutive_empty": 87,
+      "consecutive_empty": 88,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:05:44.010170+00:00",
+      "last_ok": "2027-01-01T02:21:57.702537+00:00",
       "note": "フィードにエントリが無い(壊れの可能性)"
     },
     {
@@ -10208,16 +10208,16 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 3,
-      "last_ok": "2026-12-31T02:06:31.220070+00:00",
+      "last_ok": "2027-01-01T02:23:01.711265+00:00",
       "note": ""
     },
     {
       "publisher_id": "doremi",
       "publisher": "ドレミ音楽出版社",
       "last_error": null,
-      "consecutive_empty": 87,
+      "consecutive_empty": 88,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:06:29.238109+00:00",
+      "last_ok": "2027-01-01T02:22:59.511740+00:00",
       "note": "変化なし"
     },
     {
@@ -10226,7 +10226,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-31T02:06:23.563836+00:00",
+      "last_ok": "2027-01-01T02:22:53.589722+00:00",
       "note": ""
     },
     {
@@ -10235,7 +10235,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 50,
-      "last_ok": "2026-12-31T02:06:22.781136+00:00",
+      "last_ok": "2027-01-01T02:22:48.896661+00:00",
       "note": ""
     },
     {
@@ -10244,7 +10244,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:36.064943+00:00",
+      "last_ok": "2027-01-01T02:21:50.177408+00:00",
       "note": ""
     },
     {
@@ -10253,7 +10253,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:37.033658+00:00",
+      "last_ok": "2027-01-01T02:21:51.163802+00:00",
       "note": ""
     },
     {
@@ -10262,7 +10262,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 15,
-      "last_ok": "2026-12-31T02:05:33.196903+00:00",
+      "last_ok": "2027-01-01T02:21:47.182381+00:00",
       "note": ""
     },
     {
@@ -10270,17 +10270,17 @@
       "publisher": "全音楽譜出版社",
       "last_error": null,
       "consecutive_empty": 0,
-      "last_item_count": 23,
-      "last_ok": "2026-12-31T02:05:59.439250+00:00",
+      "last_item_count": 10,
+      "last_ok": "2027-01-01T02:22:26.655899+00:00",
       "note": ""
     },
     {
       "publisher_id": "hustlecopy",
       "publisher": "東京ハッスルコピー",
       "last_error": null,
-      "consecutive_empty": 87,
+      "consecutive_empty": 88,
       "last_item_count": 0,
-      "last_ok": "2026-12-31T02:06:01.152774+00:00",
+      "last_ok": "2027-01-01T02:22:28.761233+00:00",
       "note": "新着を1件も抽出できない(壊れ/セレクタ要確認)"
     },
     {
@@ -10289,7 +10289,7 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 5,
-      "last_ok": "2026-12-31T02:05:45.754966+00:00",
+      "last_ok": "2027-01-01T02:21:59.436093+00:00",
       "note": ""
     },
     {
@@ -10298,14 +10298,14 @@
       "last_error": null,
       "consecutive_empty": 0,
       "last_item_count": 30,
-      "last_ok": "2026-12-31T02:05:56.100080+00:00",
+      "last_ok": "2027-01-01T02:22:22.774271+00:00",
       "note": ""
     }
   ],
   "run": {
-    "finished_at": "2026-12-31T02:06:35.363302+00:00",
-    "sites_ok": 30,
-    "sites_failed": 3,
-    "new_count": 2
+    "finished_at": "2027-01-01T02:23:06.496208+00:00",
+    "sites_ok": 29,
+    "sites_failed": 4,
+    "new_count": 7
   }
 }
